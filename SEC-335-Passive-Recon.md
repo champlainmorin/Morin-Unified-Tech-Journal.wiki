@@ -11,3 +11,7 @@ Passive recon is information that can be gathered about a target without directl
 * The IP address of their web server
 * Who hosted the web server
 * Potential networks to scan for more information
+
+## If it were Active Recon
+
+If we were doing active recon, we could take additional steps to gain even greater amounts of information, like nslookup to find more IP addresses or checking DNS servers for greater information regarding their systems. Or also try other things with the IPs obtained through passive recon.
