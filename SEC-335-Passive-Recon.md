@@ -14,4 +14,4 @@ Passive recon is information that can be gathered about a target without directl
 
 ## If it were Active Recon
 
-If we were doing active recon, we could take additional steps to gain even greater amounts of information, like nslookup to find more IP addresses or checking DNS servers for greater information regarding their systems. Or also try other things with the IPs obtained through passive recon.
+If we were doing active recon, we could take additional steps to gain even greater amounts of information, like nslookup to find more IP addresses or checking DNS servers for greater information regarding their systems. Or also try other things with the IPs obtained through passive recon. Additionally, social engineering could be used against the people found to be working at the organization (through LinkedIn) to try to obtain more information. All of these are helpful in a pen testing and sanctioned environment.
