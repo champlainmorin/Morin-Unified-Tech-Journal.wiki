@@ -18,7 +18,7 @@ nmap with output to sweep.txt file:
 for ip in $(seq 2 50); do sudo nmap -sn 10.0.5.$ip | grep -E "10.0.5.[0-9]|10.0.5.[0-9][0-9]" -o; done > sweep.txt
 ```
 
-# Reflection
+# Reflection on Host Discovery
 This whole process was fairly straightforward, as ping is something I was already fairly familiar with and I have dabbled with nmap on my own network. The only real trouble was re-figuring out how to do for loops in bash, so below I have left a few helpful resources for a few of the things that may prove useful later on.
 
 Nmap CL Flags:
@@ -26,3 +26,9 @@ Nmap CL Flags:
 
 Bash Cheat Sheet:
 [devhints on bash](https://devhints.io/bash)
+
+# Port Scanning
+Port scanning is a great way to get more information about a given host, like what services may be running on it and what common ports and their protocols that are being used. In this regard, nmap is your biggest friend as it has the ability to run a variety of port scans to check for things like common ports and services that might be running.
+
+## Setting up RDP on Windows 10
+Setting up Remote Desktop Connection is pretty easy through the GUI in Windows 10, simply start by opening the Settings app. Then navigate to System > Remote Desktop. Then enable RD on the computer and it should give you the required information for signing into the computer remotely via RDP.
