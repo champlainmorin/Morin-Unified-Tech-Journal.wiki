@@ -18,7 +18,7 @@ nmap with output to sweep.txt file:
 for ip in $(seq 2 50); do sudo nmap -sn 10.0.5.$ip | grep -E "10.0.5.[0-9]|10.0.5.[0-9][0-9]" -o; done > sweep.txt
 ```
 
-# Reflection on Host Discovery
+## Reflection on Host Discovery
 This whole process was fairly straightforward, as ping is something I was already fairly familiar with and I have dabbled with nmap on my own network. The only real trouble was re-figuring out how to do for loops in bash, so below I have left a few helpful resources for a few of the things that may prove useful later on.
 
 Nmap CL Flags:
@@ -55,3 +55,14 @@ This performs service detection, to try and get additional information on the se
 ### -A
 
 This flag enables OS detection, version detection, scanning for scripts, and traceroute. Feels like A means all here and its a whole lot of information.
+
+## Reflection on Port Scanning
+
+Port scanning was pretty simple, so here are a few things to keep in mind: 
+
+To scan a range of ports use "-p [start range port]-[end range port]". To scan a list of ports, you can separate each port after -p with a comma, and it will only scan the ports listed like a CSV. Everything else in Lab 2-2 was fairly plug and play, except for the setting the password of the local user on Windows, which can be done in PS via:
+
+```Powershell
+$pass = Read-Host -AsSecureString
+Set-LocalUser -name "champuser" -Password $pass
+```
