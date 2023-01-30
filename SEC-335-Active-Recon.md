@@ -32,3 +32,14 @@ Port scanning is a great way to get more information about a given host, like wh
 
 ## Setting up RDP on Windows 10
 Setting up Remote Desktop Connection is pretty easy through the GUI in Windows 10, simply start by opening the Settings app. Then navigate to System > Remote Desktop. Then enable RD on the computer and it should give you the required information for signing into the computer remotely via RDP.
+
+## Connecting to a RDP Enabled Windows Device via Remmina
+To install remmina, simply run "sudo apt install remmina" and then "remmina". Click the + button to add a new Remote Connection Profile, and then fil out the following:
+
+Server: [The IP address of the Windows box]:3389
+
+Username: [The username of a local user on that box]
+
+Password: [The password of the local user on that box]
+
+Then click "Save and Connect" and it should prompt you to accept a certificate, which after doing, will log you into the Windows machine.
