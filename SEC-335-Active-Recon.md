@@ -51,3 +51,7 @@ Here are a few nmap flags and what they do!
 ### -sV
 
 This performs service detection, to try and get additional information on the service running (like version and sometimes OS info). When run on a system that was running Windows Remote Desktop, I got back "Microsoft Terminal Services" and "OS: Windows".
+
+### -A
+
+This flag enables OS detection, version detection, scanning for scripts, and traceroute. Feels like A means all here and its a whole lot of information.
