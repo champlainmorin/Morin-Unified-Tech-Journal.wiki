@@ -6,4 +6,4 @@ Below you can find links to each page of my tech journal, which are in chronolog
 [Passive Recon Link!](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Passive-Recon)
 
 ## Week 2: Active Recon
-Active Recon, host discovery link: https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Active-Recon
+Active Recon, host discovery and port scanning link: https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Active-Recon
