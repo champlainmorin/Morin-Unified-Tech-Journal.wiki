@@ -43,3 +43,11 @@ Username: [The username of a local user on that box]
 Password: [The password of the local user on that box]
 
 Then click "Save and Connect" and it should prompt you to accept a certificate, which after doing, will log you into the Windows machine.
+
+## nmap Flag Use
+
+Here are a few nmap flags and what they do!
+
+### -sV
+
+This performs service detection, to try and get additional information on the service running (like version and sometimes OS info). When run on a system that was running Windows Remote Desktop, I got back "Microsoft Terminal Services" and "OS: Windows".
