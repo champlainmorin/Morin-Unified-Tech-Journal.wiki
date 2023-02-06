@@ -10,3 +10,5 @@ To do a DNS zone transfer use the command:
 dig axfr [IP address of DNS server]
 ```
 However, this will fail against secured DNS servers.
+
+Link to the scripts in week03:
