@@ -12,3 +12,4 @@ dig axfr [IP address of DNS server]
 However, this will fail against secured DNS servers.
 
 Link to the scripts in week03:
+[https://github.com/champlainmorin/Morin-Unified-Tech-Journal/tree/main/SEC-335/Week03](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/tree/main/SEC-335/Week03)
