@@ -14,3 +14,15 @@ The first step to this was fixing Hydra to work with the old version of Linux I 
 Host *
     HostKeyAlgorithms ssh-rsa,ssh-dss
 ```
+
+Then it was smooth sailing after resetting ssh. The actual hydra command I ran was the following:
+
+```bash
+hydra -l samwise -P sam.txt [ip address of target] -t 4 ssh
+```
+
+There's a lot here, so let me break it down: -l is for the username of the account I am trying to breach. -P is an input file of passwords. -t is the amount of tasks running at the same time. ssh is specifying the service. -o with a file name can output the results to a file. Doing this yielded one password that worked!
+
+# Root Escalation
+
+After obtaining user level access to the system, it was time to get root level access. This was quite simple, as I utilized searchsploit to get a bunch of exploits that are available for the version of Linux I was running
