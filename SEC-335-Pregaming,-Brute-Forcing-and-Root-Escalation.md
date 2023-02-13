@@ -91,3 +91,4 @@ I ran the exploit by doing this:
 This exploit created a new user with a password I chose that had root privileges. From there, it's game over for the targeted machine.
 
 # Reflection
+Overall, I only really struggled on the part that dealt with hydra due to an ssh configuration issue and the older version of OpenSSH on the server that was being attacked. The solution was provided on the canvas shell, and I described it above in the hydra section, as it stumped me for over four hours. 
