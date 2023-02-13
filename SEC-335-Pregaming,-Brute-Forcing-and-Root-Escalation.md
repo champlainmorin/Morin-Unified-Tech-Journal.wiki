@@ -2,6 +2,19 @@
 
 Using nmap with the -A flag yielded a lot of results, notably that the server was running Apache 2.2.15 on port 80 and OpenSSH 5.3 on port 22. 
 
+There's also a application you can download called nmaptocsv, which as the name implies, generates csv files from nmap data. This can be done like so:
+
+```bash
+sudo apt update
+sudo apt install python3-pip
+sudo pip install nmaptocsv 
+```
+
+```bash
+sudo nmap -sT -sV --top-ports=100 10.0.5.23 -Pn -oG top100.txt
+nmaptocsv -i top100.txt -d ‘,’
+```
+
 I then checked to see if that version of Apache had any exploits on www.exploit-db.com and found that it was vulnerable to the shellshock exploit, as the professor described. This means the server was open to arbitrary code execution. I used the exploit like so via nmap:
 
 ```bash
@@ -76,3 +89,5 @@ I ran the exploit by doing this:
 ```
 
 This exploit created a new user with a password I chose that had root privileges. From there, it's game over for the targeted machine.
+
+# Reflection
