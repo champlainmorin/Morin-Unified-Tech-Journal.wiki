@@ -9,3 +9,6 @@ Below you can find links to each page of my tech journal, which are in chronolog
 Active Recon, host discovery and port scanning link: https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Active-Recon
 
 ## Week 3: DNS Enumeration
+https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-DNS-Enumeration
+
+## Week 4: Root Escalation and Brute Forcing
