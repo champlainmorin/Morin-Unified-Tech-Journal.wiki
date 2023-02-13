@@ -12,3 +12,4 @@ Active Recon, host discovery and port scanning link: https://github.com/champlai
 https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-DNS-Enumeration
 
 ## Week 4: Root Escalation and Brute Forcing
+https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Pregaming,-Brute-Forcing-and-Root-Escalation
