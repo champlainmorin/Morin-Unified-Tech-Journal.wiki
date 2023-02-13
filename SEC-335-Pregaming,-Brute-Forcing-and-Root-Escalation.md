@@ -45,4 +45,10 @@ gcc 40839.c -o cow -lpthread -lcrypt
 
 The -l followed by a name is the library to include in compilation, the -o is the output file flag followed by the output file name, and the .c file is the input.
 
+I ran the exploit by doing this:
+
+```bash
+./cow
+```
+
 This exploit created a new user with a password I chose that had root privileges. From there, it's game over for the targeted machine.
