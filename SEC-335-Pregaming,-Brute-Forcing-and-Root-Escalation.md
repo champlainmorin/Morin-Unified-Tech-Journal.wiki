@@ -93,4 +93,4 @@ This exploit created a new user with a password I chose that had root privileges
 # Reflection
 Overall, I only really struggled on the part that dealt with hydra due to an ssh configuration issue and the older version of OpenSSH on the server that was being attacked. The solution was provided on the canvas shell, and I described it above in the hydra section, as it stumped me for over four hours. 
 
-To avoid this, I created my own Python script with Paramiko in order to test passwords, which can be found in my Week04 folder shortly. After I got hydra working I abandoned it, but I am curious to see if it works properly with the password file I used in hydra.
+To avoid this, I created my own Python script with Paramiko in order to test passwords, which can be found in my Week04 folder shortly. After I got hydra working I abandoned it, but I am curious to see if it works properly with the password file I used in hydra. The downside with this was that it was really slow, however, with my knowledge of threading in Python, in theory I could have sped it up by breaking up the list into sublists for each thread to work on.
