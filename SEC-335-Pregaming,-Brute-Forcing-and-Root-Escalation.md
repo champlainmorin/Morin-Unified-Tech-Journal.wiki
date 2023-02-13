@@ -25,4 +25,24 @@ There's a lot here, so let me break it down: -l is for the username of the accou
 
 # Root Escalation
 
-After obtaining user level access to the system, it was time to get root level access. This was quite simple, as I utilized searchsploit to get a bunch of exploits that are available for the version of Linux I was running
+After obtaining user level access to the system, it was time to get root level access. This was quite simple, as I utilized searchsploit to get a bunch of exploits that are available for the version of Linux I was running. 
+
+```bash
+searchsploit Linux Kernel 2.6
+```
+
+After finding a suitable exploit that would get me root access, I downloaded it with the following command:
+
+```bash
+searchsploit -m 40839
+```
+
+I then copied the file over to the target machine via scp with the samwise user. I then compiled the exploit on the target machine as the samwise user with the following parameters:
+
+```bash
+gcc 40839.c -o cow -lpthread -lcrypt
+```
+
+The -l followed by a name is the library to include in compilation, the -o is the output file flag followed by the output file name, and the .c file is the input.
+
+This exploit created a new user with a password I chose that had root privileges. From there, it's game over for the targeted machine.
