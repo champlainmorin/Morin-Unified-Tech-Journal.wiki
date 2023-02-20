@@ -16,3 +16,6 @@ https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Pregam
 
 ## Week 5: Password Guessing
 https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Password-Guessing
+
+### Week 5: Breaking Into Physical Kali Box
+https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Breaking-Into-Kali 
