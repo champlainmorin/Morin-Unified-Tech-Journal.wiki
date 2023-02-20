@@ -34,7 +34,7 @@ The -x specifies the max password length, and the -m the minimum.
 
 # Issues had
 
-Only real issue I continuously run into is time-management, as cracking takes a lot of time, especially ssh do to the nature of the protocol. This means I work late and have to let hydra run for hours into the night in order to get the results I need.
+Only real issue I continuously run into is time-management, as guessing takes a lot of time, especially ssh do to the nature of the protocol. This means I work late and have to let hydra run for hours into the night in order to get the results I need.
 
 # Reflection
 
