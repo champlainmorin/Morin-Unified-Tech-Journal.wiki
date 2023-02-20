@@ -13,3 +13,6 @@ https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-DNS-En
 
 ## Week 4: Root Escalation and Brute Forcing
 https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Pregaming,-Brute-Forcing-and-Root-Escalation
+
+## Week 5: Password Guessing
+https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Password-Guessing
