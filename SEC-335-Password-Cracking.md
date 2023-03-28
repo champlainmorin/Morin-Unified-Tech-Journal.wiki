@@ -26,3 +26,7 @@ Hashcat is more efficient than john, and it can be used like so:
 
 
 https://hashcat.net/wiki/doku.php?id=hashcat has shadow references like `$6$`.
+
+
+## Reflection
+I spent a lot of time fixing git, which isn't totally related. But the real trouble is simply waiting for calculations to finish, because it takes so long for a computer to crack a password. It takes six hours, which doesn't exactly flow with my work style.
