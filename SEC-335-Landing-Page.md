@@ -19,3 +19,5 @@ https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Passwo
 
 ### Week 5: Breaking Into Physical Kali Box
 https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Breaking-Into-Kali 
+
+## Week 6: Password Cracking
