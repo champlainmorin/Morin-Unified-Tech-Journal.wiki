@@ -24,6 +24,5 @@ Hashcat is more efficient than john, and it can be used like so:
 
 `hashcat -m 1800 -a 0 -o [output file name] [unshadow file name] [wordlist file name]`
 
-Make sure to understand how the algorithm within the shadow file relates with the flags you may need to pass to the program.Find a good reference that relates the code in the shadow file ($6$ or other) to the algorithm.  Link to that.
 
-https://hashcat.net/wiki/doku.php?id=hashcat has shadow references like $6$.
+https://hashcat.net/wiki/doku.php?id=hashcat has shadow references like `$6$`.
