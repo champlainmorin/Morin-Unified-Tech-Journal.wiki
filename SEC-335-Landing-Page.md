@@ -23,5 +23,6 @@ https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Breaki
 ## Week 6: Password Cracking
 https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Password-Cracking
 
-## Week 7: Hacking Pippin
-https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Pippin 
+## Week 7: Hacking Pippin and Webshells
+https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Pippin
+https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-PHP-Webshells
