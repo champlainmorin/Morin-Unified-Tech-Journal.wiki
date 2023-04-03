@@ -21,3 +21,4 @@ https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Passwo
 https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Breaking-Into-Kali 
 
 ## Week 6: Password Cracking
+https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Password-Cracking
