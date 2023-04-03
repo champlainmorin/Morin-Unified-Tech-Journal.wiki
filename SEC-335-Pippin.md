@@ -29,7 +29,7 @@ SELECT * FROM user;
 This gave me a list of the mediawiki users who were there, and their password hashes. There was Pippin, with a password hash, which I cracked in the next segment.
 
 ## Password Cracking
-I had to do a little digging, but I ultimately found the right set of formatting and commands to get this working. I had to modify the hash string to remove a `:64:` string from the hash, so it would run in netcat properly. This looked like this:
+I had to do a little digging, but I ultimately found the right set of formatting and commands to get this working. I had to modify the hash string to remove a `:64:` string from the hash, so it would run in hashcat properly. This looked like this:
 
 ```bash
 sha512:30000:64:7zMbdjXKrFDDq4CRF5q9ow==:49ImFWdWRVz2dCDsJPj+P0Xovz153VenjKk7npuK7u5xgo21IUh+eY0QH8fQxdH/Cjx3zxZyQcfNChAnP11GNg== (Original)
