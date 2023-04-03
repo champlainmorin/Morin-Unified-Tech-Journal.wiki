@@ -13,3 +13,6 @@ weevely http://[target ip]/[path to weevely file] [password]
 ```
 
 And now you have a reverse shell that is encrypted to the target computer.
+
+## Reflection
+This assignment was fairly straightforward, as it essentially simplifies the previous work we have done with other webshells. This also obfuscates the process, possibly fooling IDS's about our presence through encryption.
