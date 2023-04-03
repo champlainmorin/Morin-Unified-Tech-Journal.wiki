@@ -42,4 +42,4 @@ I then ran the following netcat command to get it cracked:
 hashcat -m 12100 peregrinhash.txt -w4 -a0 rockyou.txt -o perecracked.txt
 ```
 
-The `-m 12100` was for the specific mode of crack that mediawiki uses by default, and then I inputted the rockyou.txt wordlist and outputted to a file called perecracked.txt.
+The `-m 12100` was for the specific type of hash that mediawiki uses by default, and then I inputted the rockyou.txt wordlist and outputted to a file called perecracked.txt.
