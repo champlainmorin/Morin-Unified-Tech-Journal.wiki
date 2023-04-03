@@ -8,4 +8,10 @@ After doing that, I ran an nmap -A scan against it to check out what it has runn
 ![image](https://user-images.githubusercontent.com/71420491/229401714-3908192a-aefb-4947-834f-15a788af6e8b.png)
 
 ## FTP Server
-After messing around with ftp, I figured out how to ftp into the system, which I did with anonymous credentials, which was "anonymous" for the username and a bogus email address for the password, like "dwadawa@dwada.co". I then looked through the main directory with the `ls` command and found a not-protected folder called upload, which I `cd` into. I then used the FTP `put` command to upload my own file to this directory, which happens to be my own php script that has a few commands stored in it, which I used to reverse shell my way into the system.
+After messing around with FTP, I figured out how to ftp into the system, which I did with anonymous credentials, which was "anonymous" for the username and a bogus email address for the password, like "dwadawa@dwada.co". I then looked through the main directory with the `ls` command and found a not-protected folder called upload, which I `cd` into. I then used the FTP `put` command to upload my own file to this directory, which happens to be my own php script that has a few commands stored in it, which I used to reverse shell my way into the system. I could run the php script by simply navigating to 10.0.5.25/upload/morin5.php in a web browser, which yielded this result:
+![image](https://user-images.githubusercontent.com/71420491/229402297-b75c0238-965c-4b41-b7aa-cf8d102686ee.png)
+
+What you don't see is the part where it runs a reverse shell, because I didn't echo that part. There was also a file of note in the first directory of the FTP server, named LocalSettings.php, that had a password still in it.
+
+## MySQL
+I then found out that there was an SQL server running on here, which I discovered by `cat`ing the /etc/passwd file. I logged in to the MySQL server with the credentials I had found earlier in the FTP server, the file called LocalSettings.php, which had the root MySQL password.
