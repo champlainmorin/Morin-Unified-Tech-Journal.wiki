@@ -14,4 +14,24 @@ After messing around with FTP, I figured out how to ftp into the system, which I
 What you don't see is the part where it runs a reverse shell, because I didn't echo that part. There was also a file of note in the first directory of the FTP server, named LocalSettings.php, that had a password still in it.
 
 ## MySQL
-I then found out that there was an SQL server running on here, which I discovered by `cat`ing the /etc/passwd file. I logged in to the MySQL server with the credentials I had found earlier in the FTP server, the file called LocalSettings.php, which had the root MySQL password.
+I then found out that there was an SQL server running on here, which I discovered by `cat`ing the /etc/passwd file. I logged in to the MySQL server with the credentials I had found earlier in the FTP server, the file called LocalSettings.php, which had the root MySQL password. I then used my Database training to navigate through the MySQL database with the following commands:
+
+```bash
+mysql -u root -p 
+
+SHOW DATABASES;
+USE mediawiki;
+SHOW TABLES;
+SELECT * FROM user;
+
+```
+
+This gave me a list of the mediawiki users who were there, and their password hashes. There was Pippin, with a password hash, which I cracked in the next segment.
+
+## Password Cracking
+I had to do a little digging, but I ultimately found the right set of formatting and commands to get this working. I had to modify the hash string to remove a `:64:` string from the hash, so it would run in netcat properly. This looked like this:
+
+```bash
+sha512:30000:64:7zMbdjXKrFDDq4CRF5q9ow==:49ImFWdWRVz2dCDsJPj+P0Xovz153VenjKk7npuK7u5xgo21IUh+eY0QH8fQxdH/Cjx3zxZyQcfNChAnP11GNg== (Original)
+sha512:30000:7zMbdjXKrFDDq4CRF5q9ow==:49ImFWdWRVz2dCDsJPj+P0Xovz153VenjKk7npuK7u5xgo21IUh+eY0QH8fQxdH/Cjx3zxZyQcfNChAnP11GNg==    (Modified)
+```
