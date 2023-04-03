@@ -35,3 +35,11 @@ I had to do a little digging, but I ultimately found the right set of formatting
 sha512:30000:64:7zMbdjXKrFDDq4CRF5q9ow==:49ImFWdWRVz2dCDsJPj+P0Xovz153VenjKk7npuK7u5xgo21IUh+eY0QH8fQxdH/Cjx3zxZyQcfNChAnP11GNg== (Original)
 sha512:30000:7zMbdjXKrFDDq4CRF5q9ow==:49ImFWdWRVz2dCDsJPj+P0Xovz153VenjKk7npuK7u5xgo21IUh+eY0QH8fQxdH/Cjx3zxZyQcfNChAnP11GNg==    (Modified)
 ```
+
+I then ran the following netcat command to get it cracked:
+
+```bash
+hashcat -m 12100 peregrinhash.txt -w4 -a0 rockyou.txt -o perecracked.txt
+```
+
+The `-m 12100` was for the specific mode of crack that mediawiki uses by default, and then I inputted the rockyou.txt wordlist and outputted to a file called perecracked.txt.
