@@ -42,4 +42,7 @@ I then ran the following netcat command to get it cracked:
 hashcat -m 12100 peregrinhash.txt -w4 -a0 rockyou.txt -o perecracked.txt
 ```
 
-The `-m 12100` was for the specific type of hash that mediawiki uses by default, and then I inputted the rockyou.txt wordlist and outputted to a file called perecracked.txt.
+The `-m 12100` was for the specific type of hash that mediawiki uses by default, and then I inputted the rockyou.txt wordlist and outputted to a file called perecracked.txt. The `-w4` is the workload profile, and 4 is the highest setting (meaning it is the highest performance but also the most power heavy) and I was able to crack it in half an hour while my CPU redlined at 105 degrees Celsius (which I will not repeat). The `-a0` specified that the attack I was trying to do was a dictionary attack, and allowed me to feed in the rockyou wordlist. This resulted in me getting the password 'palentir'. 
+
+## Result
+With the cracked password, I attempted to SSH into root of pippin.shire.org, and to my surprise, that was it! I then got the flag for the the root and finished the assignment.
