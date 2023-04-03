@@ -46,3 +46,10 @@ The `-m 12100` was for the specific type of hash that mediawiki uses by default,
 
 ## Result
 With the cracked password, I attempted to SSH into root of pippin.shire.org, and to my surprise, that was it! I then got the flag for the the root and finished the assignment.
+
+# Reflection
+This week was a fun one, as I had the chance to put all of my combined skills to the test on a project that was pretty hands off. I managed to only need help really for the first part with FTP, as I have never touched FTP before, and I have always used SCP to copy files to and from another machine via CL. 
+
+The administrator made the mistake of using the same password for his mediawiki account as his root password for the computer. He also made the mistake of allowing SSH into root, which I was able to do, but that still wouldn’t have stopped me from su’ing as root and using the password I cracked anyway.
+
+Also the mistake of allowing anyone to access the FTP files from a browser, as people could simply upload executable code. Also the anonymous access thing just seems like a bad idea.
