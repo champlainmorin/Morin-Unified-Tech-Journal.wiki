@@ -28,3 +28,7 @@ nc -nlvp 4444
 ```
 
 This uses netcat to listen for incoming reverse shells on the port 4444, but you can use whatever port you like.
+
+# Reflection
+
+All in all, this was a nice and easy lab. I liked looking up different languages for potential reverse shelling, as most of the time, they may have at least one compiler (or in Python's case, interpreter) installed for at least one language. So it helps to know how to reverse shell in many different languages in order to have the best chance of getting one running on any given system.
