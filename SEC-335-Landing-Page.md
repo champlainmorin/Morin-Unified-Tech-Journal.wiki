@@ -27,5 +27,7 @@ https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Passwo
 https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Pippin
 https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-PHP-Webshells\
 
-## Week 8: Weevely
+## Week 8: Weevely and Reverse Shells
 https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Weevely 
+
+https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Reverse-Shells 
