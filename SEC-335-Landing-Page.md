@@ -31,3 +31,5 @@ https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-PHP-We
 https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Weevely 
 
 https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Reverse-Shells 
+
+## Week 9: SQL Injection and Gloin
