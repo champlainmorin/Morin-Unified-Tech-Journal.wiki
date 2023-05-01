@@ -33,3 +33,4 @@ https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Weevel
 https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Reverse-Shells 
 
 ## Week 9: SQL Injection and Gloin
+https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-SQL-Injection
