@@ -7,6 +7,7 @@ https://akimbocore.com/article/exploiting-sql-injection-with-sqlmap/ This gave m
 ```bash
 dirb [url here] -r // To get subdirectories of a website using common names.
 ```
+You can also specify in the URL the subdir that you want to start from. Like I started from https://10.0.5.31/entrance_exam/
 
 Don't forget about 
 ```bash
