@@ -4,7 +4,7 @@ The two commands I used:
 
 ```bash
 For SUID files:
-find / -perm -4000 -print 2>/dev/null
+find / -perm -u=s -type f 2>/dev/null
 ```
 
 ```bash
