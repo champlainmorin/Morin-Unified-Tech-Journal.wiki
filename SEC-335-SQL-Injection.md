@@ -20,7 +20,7 @@ Then run the following commands for various tasks:
 ```bash
 To get database list with SQLMap, use the following:
 
-python sqlmap.py -u [url here] --dbs
+python sqlmap.py -u [url here]?id= --dbs
 
 To get all tables in DB:
 
