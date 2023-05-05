@@ -35,3 +35,6 @@ https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Revers
 ## Week 9: SQL Injection and Gloin
 https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-SQL-Injection
 https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Gloin 
+
+## Week 10: Permission Vulns
+https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Permission-Vulns 
