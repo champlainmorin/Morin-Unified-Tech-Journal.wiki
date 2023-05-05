@@ -8,7 +8,8 @@ https://akimbocore.com/article/exploiting-sql-injection-with-sqlmap/ This gave m
 dirb [url here] -r // To get subdirectories of a website using common names.
 ```
 
-Don't forget about ```bash
+Don't forget about 
+```bash
 1' or 1=1
 ```
 
