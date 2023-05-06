@@ -5,4 +5,6 @@
 * * The password of the phpmyadmin account I was authenticating with
 * rhosts 
 * * The IP or URL of the server I am targeting
+
+
 And then, after setting all these, I can type “run” or “exploit” to run the exploit. And this exploit then opens a reverse shell for me to connect to the host through the phpmyadmin exploit. Comparing this to my previous work in doing manual hacking, this is by far the most efficient way of completing a task. However, I do find it tedious to find the name of the specific exploit I am looking for, as I have yet to find something as convenient as searchsploit or exploit-db. 
