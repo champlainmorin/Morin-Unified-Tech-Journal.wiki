@@ -38,3 +38,6 @@ https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Gloin
 
 ## Week 10: Permission Vulns
 https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Permission-Vulns 
+
+## Week 11: Metasploit
+https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-335-Metasploit 
