@@ -30,7 +30,7 @@ RSMangler will take a wordlist and then generate a lot of different variations o
 rsmangler --file output.txt --output mangled.txt -x 12 -m 9 -p
 ```
 
-The -x specifies the max password length, and the -m the minimum.
+The -x specifies the max password length, and the -m the minimum. -p disables permutations. 
 
 # Issues had
 
