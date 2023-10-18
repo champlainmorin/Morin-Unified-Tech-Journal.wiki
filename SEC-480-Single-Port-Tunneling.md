@@ -25,5 +25,6 @@ This looks like this in my example:
 
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/ad97ec11-8016-4fe6-8bd2-3b12e0e09e89)
 
+After that, copy the contents of the .pub file that was created. Now go back to the attacking machine and create a new user with the following command (make sure you are root by using `sudo su`):
 
-
+`useradd -m -s /usr/bin/bash [accountname]` My account name was "throwaway".
