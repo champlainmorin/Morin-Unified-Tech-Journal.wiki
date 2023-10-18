@@ -7,3 +7,10 @@ Forward tunneling is more or less simple in concept, just map a target's port to
 In this above example, I mapped my local port of 9111 to the target's port 8923, with the following command: 
 
 `ssh -N -L 0.0.0.0:9111:10.0.17.200:8923 [username]@10.0.17.200`
+
+In theory, any set of ports can be mapped to any other set of ports, so you can simply swap out the "9111" and "8923" for whatever ports you want to target/use. And then after doing this, you can simply access your localhost to get access to the target's service on that port, like so:
+
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/b912d38f-2ac4-4228-a789-257dbd05795d)
+
+# Backward Tunneling
+Backward tunneling is a tad more complicated, as it requires some nuance in order to better protect the attacker from opening oneself up to a counter-attack. 
