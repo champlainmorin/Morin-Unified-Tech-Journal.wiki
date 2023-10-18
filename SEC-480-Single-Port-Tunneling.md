@@ -40,3 +40,18 @@ While in this account, I ran a bunch of commands I'll show in my example here:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/8d9e5895-94ce-4a4c-9e27-9e42d8838556)
 
 Essentially, I created an .ssh folder in the new account's home directory, and then created the "authorized_keys" file in that .ssh folder. After doing so, I pasted the copied .pub file contents into the file, and promptly used chmod to limit access of the "authorized_keys" file to 600 and the .ssh folder to 700.
+
+## Execution of the Tunnel
+
+After doing all this, SSH back into the target from the attacking computer. then run the following command: 
+
+`ssh -o StrictHostKeyChecking=no -T -R [local_port]:localhost:[target_port] [accountname]@[localIP] -i [privatekeyfilename]`
+
+Here is my example of the above command:
+
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/e78e9e43-888e-4f0e-a9e2-595c0a7ead61)
+
+This should complete the tunnel, and on the local (attacking) machine, you should be able to access items on the target's port similar to the forward tunnel, like so:
+
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/8fbf15fb-1cbf-45ae-8560-55303bde07e6)
+
