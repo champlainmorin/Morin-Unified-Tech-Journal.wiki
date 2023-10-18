@@ -28,3 +28,13 @@ This looks like this in my example:
 After that, copy the contents of the .pub file that was created. Now go back to the attacking machine and create a new user with the following command (make sure you are root by using `sudo su`):
 
 `useradd -m -s /usr/bin/bash [accountname]` My account name was "throwaway".
+
+Then su into the account by running:
+
+`su - [accountname]` Mine looked like `su - throwaway`.
+
+While in this account, I ran a bunch of commands I'll show in my example here:
+
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/8d9e5895-94ce-4a4c-9e27-9e42d8838556)
+
+Essentially, I created an .ssh folder in the new account's home directory, and then created the "authorized_keys" file in that .ssh folder. After doing so, I pasted the copied .pub file contents into the file, and promptly used chmod to limit access of the "authorized_keys" file to 600 and the .ssh folder to 700.
