@@ -17,6 +17,8 @@ In theory, any set of ports can be mapped to any other set of ports, so you can 
 # Backward Tunneling
 Backward tunneling is a tad more complicated, as it requires some nuance in order to better protect the attacker from opening oneself up to a counter-attack. 
 
+## Setup
+
 The first real step is SSH'ing into the target system first. From there, create an SSH key pair in order to SSH into the target from the attacking machine on an account on the attacker's computer that has restricted access. Use the following command:
 
 `ssh-keygen -N "" -C [accountname] -f [fileoutputname]`
