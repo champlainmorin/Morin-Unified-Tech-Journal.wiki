@@ -9,7 +9,7 @@
 `set protocols static route 0.0.0.0/0 next-hop 10.0.17.2`
 `set system name-server 10.0.17.2`
 `commit save`
-`set system host-name zach-vyos01`
+`set system host-name zach-vyos01` # This did not work.
 `commit save`
 `set system login user vyos authentication plaintext-password [passwordhere]` # This did not work.
 `commit save`
