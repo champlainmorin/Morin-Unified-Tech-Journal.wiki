@@ -6,3 +6,6 @@
 `set interface ethernet eth0 description WAN`
 `set interface ethernet eth1 description LAN`
 `commit save`
+`set protocols static route 0.0.0.0/0 next-hop 10.0.17.2`
+`set system name-server 10.0.17.2`
+`commit save`
