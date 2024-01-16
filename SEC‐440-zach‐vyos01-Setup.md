@@ -27,3 +27,5 @@ I rebooted into GRUB and chose Lost Password Change in order to change the vyos 
 `set high-availability vrrp group LAN priority 200`
 `commit; save`
 
+
+
