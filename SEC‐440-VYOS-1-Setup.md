@@ -14,4 +14,8 @@
 `set system login user vyos authentication plaintext-password [passwordhere]` # This did not work.
 `commit save`
 
-I rebooted into GRUB and chose Lost Password Change in order to change the vyos password.
+I rebooted into GRUB and chose Lost Password Change in order to change the vyos password. VRID is 158.
+
+`set high-availability vrrp group WAN vrid 158`
+`set high-availability vrrp group WAN interface eth0`
+`set high-availability vrrp group WAN address 10.0.17.108`
