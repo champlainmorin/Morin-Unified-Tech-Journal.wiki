@@ -1,2 +1,7 @@
-> config
-> test
+`config`
+`set interface ethernet eth0 address 10.0.17.18/24`
+`set interface ethernet eth1 address 10.0.5.2/24`
+`commit save`
+`set interface ethernet eth0 description WAN`
+`set interface ethernet eth1 description LAN`
+`commit save`
