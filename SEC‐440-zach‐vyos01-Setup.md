@@ -6,8 +6,8 @@
 * `set interface ethernet eth1 description LAN`
 * `set protocols static route 0.0.0.0/0 next-hop 10.0.17.2`
 * `set system name-server 10.0.17.2`
-* `set system host-name zach-vyos01` # This did not work.
-* `set system login user vyos authentication plaintext-password [passwordhere]` # This did not work.
+* `set system host-name zach-vyos01` 
+* `set system login user vyos authentication plaintext-password [passwordhere]`
 * `commit` 
 * `save`
 
