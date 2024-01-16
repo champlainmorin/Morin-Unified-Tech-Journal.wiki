@@ -12,3 +12,4 @@
 `set system host-name zach-vyos01`
 `commit save`
 `set system login user vyos authentication plaintext-password [passwordhere]`
+`commit save`
