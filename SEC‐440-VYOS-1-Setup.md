@@ -11,5 +11,7 @@
 `commit save`
 `set system host-name zach-vyos01`
 `commit save`
-`set system login user vyos authentication plaintext-password [passwordhere]`
+`set system login user vyos authentication plaintext-password [passwordhere]` # This did not work.
 `commit save`
+
+I rebooted into GRUB and chose Lost Password Change in order to change the vyos password.
