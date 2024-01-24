@@ -12,21 +12,22 @@ Overwrote the larger drive in the drive selection to install ESXI 8.0.0.
 
 
 
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/f7006b1d-b427-4174-80e3-9fd0bb10f0e5)
+Press F2 to configure the server. Navigate to Configure Management Network. Then go to IPv4 Configuration and configure the proper IPv4 static address: 
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/00f65869-3020-4d40-9060-a4ede3cf569d)
 
-Press F2
 
-Navigate to Configure Management Network.
-
-Then go to IPv4 Configuration and configure the proper IPv4 static address:
-
-Now I log into the ESXi Host Client at that above IPv4 address:
+Now I log into the ESXi Host Client at that above IPv4 address in a browser and navigate to the storage tab:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/43964e33-9a89-4ad0-b2bf-841aff35f6a1)
 
 And now I want to create a new datastore.
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/0b80b588-2481-45af-b517-de3db6d066ce)
 
-End result:
+Now I want a virtual network, so I clicked the Networking tab and am now going to "Add standard virtual switch":
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/ae53bad9-8751-4701-9fab-c18ab375b5d3)
 
-Now I want a virtual network, so I clicked the Networking tab and am now going to Add standard virtual switch:
-
+Then I had to create a new port group that is attached to the newly created virtual switch:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/8f531ae5-f904-43ef-a6bb-84b903d12991)
 
 Creating a new virtual machine:
 
