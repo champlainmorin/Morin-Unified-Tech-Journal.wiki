@@ -41,4 +41,6 @@ In the above screenshot I had to upload ISO’s containing the installation medi
 For installing Pfsense, I just left everything at its defaults and simply selected ZFS for filesystem and chose the only drive I had made for the virtual machine.
 
 
-Webconfigurator setup for pfsense is above.
+Webconfigurator setup for pfsense is below:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/10f4ac2d-73e7-46d0-bef0-cc409a4a5479)
+
