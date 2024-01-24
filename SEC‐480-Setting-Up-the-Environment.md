@@ -29,10 +29,15 @@ Now I want a virtual network, so I clicked the Networking tab and am now going t
 Then I had to create a new port group that is attached to the newly created virtual switch:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/8f531ae5-f904-43ef-a6bb-84b903d12991)
 
-Creating a new virtual machine:
+Creating a new virtual machine, which I followed the defaults for:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/8fae8d4a-4749-496f-a936-5e8e77c079fb)
+
+Giving the virtual machine network adapters and the ISO for pfsense:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/cb746528-8c55-4680-be49-5e6f87dddc08)
 
 In the above screenshot I had to upload ISO’s containing the installation media for getting the operating system onto any of my virtual machines. I just uploaded all the images that I found on the school’s X: drive that were in the 480 folder.
 
+# Setting Up Pfsense
 For installing Pfsense, I just left everything at its defaults and simply selected ZFS for filesystem and chose the only drive I had made for the virtual machine.
 
 
