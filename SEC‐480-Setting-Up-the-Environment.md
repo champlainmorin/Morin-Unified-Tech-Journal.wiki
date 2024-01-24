@@ -1,6 +1,6 @@
 # Setting up ESXI
 To begin, we had to access the IPMI for our server and plug in the installation media that contained ESXI 8.0 on it. 
-![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/45c2102a-4b52-443a-8827-eed9d596fa83)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/6046b645-b483-4d43-a51b-8aca1d35b4a3)
 
 Then we had to get to iKVM to remote into the machine from IPMI:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/7195f1a4-64ec-425f-89ed-6f3f899edb7a)
