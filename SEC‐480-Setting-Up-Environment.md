@@ -1,5 +1,6 @@
 # Setting up ESXI
 To begin, we had to access the IPMI for our server and plug in the installation media that contained ESXI 8.0 on it. 
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/45c2102a-4b52-443a-8827-eed9d596fa83)
 
 iKVM/HTML5 in IPMI to connect to the machine. Then press F11 to get into the boot menu, and then load the "UEFI: General UDisk 5.00."
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/462d290c-d590-43df-a273-55c08dbdb332)
