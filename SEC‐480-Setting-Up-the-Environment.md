@@ -44,3 +44,7 @@ For installing Pfsense, I just left everything at its defaults and simply select
 Webconfigurator setup for pfsense is below:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/10f4ac2d-73e7-46d0-bef0-cc409a4a5479)
 
+Set the DNS Resolver setting Outgoing Network Interfaces to WAN:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/634bdc4b-896e-4647-9bd3-a99b775185fa)
+
+
