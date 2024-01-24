@@ -11,8 +11,8 @@ iKVM/HTML5 in IPMI to connect to the machine. Then press F11 to get into the boo
 Overwrote the larger drive in the drive selection to install ESXI 8.0.0.
 
 
-
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/f7006b1d-b427-4174-80e3-9fd0bb10f0e5)
+
 Press F2 to configure the server. Navigate to Configure Management Network. Then go to IPv4 Configuration and configure the proper IPv4 static address: 
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/00f65869-3020-4d40-9060-a4ede3cf569d)
 
