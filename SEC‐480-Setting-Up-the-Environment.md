@@ -47,4 +47,9 @@ Webconfigurator setup for pfsense is below:
 Set the DNS Resolver setting Outgoing Network Interfaces to WAN:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/634bdc4b-896e-4647-9bd3-a99b775185fa)
 
+# Xubuntu Setup
+Setting up Xubuntu was as easy as booting the installation media and following the directions to make a named administrator user. I then had to set my manual IP address settings in the following menu:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/e7f2b5a1-711a-4164-9384-ba3ce4689de3)
+
+
 
