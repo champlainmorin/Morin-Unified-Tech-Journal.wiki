@@ -51,5 +51,8 @@ Set the DNS Resolver setting Outgoing Network Interfaces to WAN:
 Setting up Xubuntu was as easy as booting the installation media and following the directions to make a named administrator user. I then had to set my manual IP address settings in the following menu:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/e7f2b5a1-711a-4164-9384-ba3ce4689de3)
 
+Then I had to set the hostname with the following command:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/2e6b3fc2-50ef-4a59-b0a1-85f5d63a2edf)
+
 
 
