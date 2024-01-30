@@ -19,7 +19,9 @@ And also make sure to enable and start it:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/87883e4d-3048-407a-bd6f-058e058f10ca)
 
 ## Setting up SSH
-
+### Setting up 2FA SSH
+First you need the command to install EPEL, which is done with this:
+* sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
 
 ## Setting up Firewall Rules
 
