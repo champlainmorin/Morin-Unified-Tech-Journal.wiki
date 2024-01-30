@@ -23,6 +23,9 @@ And also make sure to enable and start it:
 First you need the command to install EPEL, which is done with this:
 * sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
 
+Then you have to install Google Authenticator.
+* sudo yum install google-authenticator
+
 ## Setting up Firewall Rules
 
 All that is left to do is to allow for the host based firewall to accept in requests from the public for the webserver. This can be done with the following commands:
