@@ -1,4 +1,6 @@
 # Setting up web01
+
+## Setting up Networking
 To begin, we need to get the web01 server online, and we can do this through trusty nmtui.
 * sudo nmtui
 
@@ -7,6 +9,8 @@ Then we have to configure it like so:
 
 The next step is then updating the yum repository with the following command:
 * sudo yum update
+
+## Setting up Apache
 
 After that, it is finally time to install httpd in order to get Apache on the system:
 * sudo yum install httpd
