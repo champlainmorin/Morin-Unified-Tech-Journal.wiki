@@ -36,6 +36,8 @@ First you need the command to install EPEL, which is done with this:
 Then you have to install Google Authenticator.
 * sudo yum install google-authenticator
 
+Run through the google-authenticator setup that is documented here: [Digital Ocean Centos 7 Google SSH](https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-7#step-1-installing-google-s-pam)
+
 ## Setting up Firewall Rules
 
 All that is left to do is to allow for the host based firewall to accept in requests from the public for the webserver. This can be done with the following commands:
