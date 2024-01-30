@@ -1,5 +1,7 @@
 To begin, this is the same document that will be followed for both vyos01 and vyos02 setups. Just change things like priority to make sure that vyos01 is always the master.
 
+# Starting Setup commands
+
 * `show interfaces`
 * `config`
 * `set interface ethernet eth0 address 10.0.17.18/24`
