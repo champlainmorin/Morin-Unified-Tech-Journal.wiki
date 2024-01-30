@@ -22,6 +22,8 @@ And also make sure to enable and start it:
 
 All that is left to do is to allow for the host based firewall to accept in requests from the public for the webserver. This can be done with the following commands:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/c6ee0c66-d545-4cc8-b176-bc4a93556b4b)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/98139a77-d77c-4f2c-994e-99a3ce4b571b)
+
 
 If everything worked correctly and vyos01 firewall is set up, then you should be able to browse to the vyos01 firewall page and get the web01 website:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/a45cc92c-9fad-4370-9dbc-789fc0bce38c)
