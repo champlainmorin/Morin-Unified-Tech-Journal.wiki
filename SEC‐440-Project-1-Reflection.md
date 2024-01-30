@@ -1,1 +1,1 @@
-Test
+Going through this lab was certainly interesting, but luckily I didn't have too much trouble. The biggest trial I had was implementing 2FA for my SSH, just because there was an issue regarding the QR code that it generated. Since I was just running without a GUI, the QR code was getting cut off before I had a chance to scan it. Therefore, on my web01 box, I installed GNOME Desktop.
