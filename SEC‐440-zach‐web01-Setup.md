@@ -7,3 +7,6 @@ Then we have to configure it like so:
 
 The next step is then updating the yum repository with the following command:
 * sudo yum update
+
+After that, it is finally time to install httpd in order to get Apache on the system:
+* sudo yum install httpd
