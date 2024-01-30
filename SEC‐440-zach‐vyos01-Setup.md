@@ -21,11 +21,11 @@ I rebooted into GRUB and chose Lost Password Change in order to change the vyos 
 * `save`
 * `run show vrrp` This command shows the configuration of the VRRP.
 
-`set high-availability vrrp group LAN vrid 10`
-`set high-availability vrrp group LAN interface eth1`
-`set high-availability vrrp group LAN address 10.0.5.1/24`
-`set high-availability vrrp group LAN priority 200`
-`commit; save`
+* `set high-availability vrrp group LAN vrid 10`
+* `set high-availability vrrp group LAN interface eth1`
+* `set high-availability vrrp group LAN address 10.0.5.1/24`
+* `set high-availability vrrp group LAN priority 200`
+* `commit; save`
 
 # Setting up NAT on vyos:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/c63a9093-3b1c-4670-a891-187e641de7fb)
