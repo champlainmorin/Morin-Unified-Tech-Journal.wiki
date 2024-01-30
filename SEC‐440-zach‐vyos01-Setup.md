@@ -27,3 +27,7 @@ I rebooted into GRUB and chose Lost Password Change in order to change the vyos 
 `set high-availability vrrp group LAN priority 200`
 `commit; save`
 
+# Setting up NAT on vyos:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/c63a9093-3b1c-4670-a891-187e641de7fb)
+
+
