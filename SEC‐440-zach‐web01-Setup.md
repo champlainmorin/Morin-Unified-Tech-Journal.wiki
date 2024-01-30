@@ -43,6 +43,7 @@ Using the following command to append this line to sshd `auth required pam_googl
 
 Now to set up SSHD to work with this new authentication method, so we start by opening sshd_config:
 * sudo vim /etc/ssh/sshd_config
+
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/48f8102a-4169-4c2b-bcde-f003bfd1123c)
 
 Make sure that `ChallengeResponseAuthentication` is set to yes.
