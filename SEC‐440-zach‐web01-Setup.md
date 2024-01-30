@@ -4,3 +4,6 @@ To begin, we need to get the web01 server online, and we can do this through tru
 
 Then we have to configure it like so:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/2947a66b-c10b-4370-bd3c-e6f95e338c3c)
+
+The next step is then updating the yum repository with the following command:
+* sudo yum update
