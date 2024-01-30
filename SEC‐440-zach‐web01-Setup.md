@@ -21,5 +21,5 @@ And also make sure to enable and start it:
 ## Setting up Firewall Rules
 
 All that is left to do is to allow for the host based firewall to accept in requests from the public for the webserver. This can be done with the following commands:
-![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/2f27c01e-1893-47aa-bf33-0cbc29d86ae1)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/c6ee0c66-d545-4cc8-b176-bc4a93556b4b)
 
