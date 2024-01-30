@@ -19,6 +19,16 @@ And also make sure to enable and start it:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/87883e4d-3048-407a-bd6f-058e058f10ca)
 
 ## Setting up SSH
+First off, we need to make sure that sshd is on, and we can do that with:
+* sudo systemctl status sshd
+
+After doing that, we can configure no root login via editing the sshd_config file like so:
+* sudo vim /etc/ssh/sshd_config
+
+And changing the PermitRootLogin from yes to no:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/9becdd57-50e1-4b22-85fa-28fcef0d54c3)
+
+
 ### Setting up 2FA SSH
 First you need the command to install EPEL, which is done with this:
 * sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
