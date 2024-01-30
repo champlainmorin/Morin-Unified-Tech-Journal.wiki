@@ -1,1 +1,5 @@
+# Struggles 
 Going through this lab was certainly interesting, but luckily I didn't have too much trouble. The biggest trial I had was implementing 2FA for my SSH, just because there was an issue regarding the QR code that it generated. Since I was just running without a GUI, the QR code was getting cut off before I had a chance to scan it. Therefore, on my web01 box, I installed GNOME Desktop.
+
+# Chronological Events
+To start, I built up vyos01 and vyos02 in sync, so whenever I did something on one, I did the same on the other. I did stuff like set up the networking, setting up NAT rules, and setting up VRRP in sync. I then worked on getting the web01 system up and running, as I knew it was going to be the second most complicated machine to set up. For that machine, I set up networking with nmtui, then I set up Apache, then SSH with 2FA. I tested each step as I went because I had already set up the vyos01 and 02 rules to do so, but it did require me to set up my xubuntu-wan machine. Setting up the two Xubuntu machines was quite simple, as all I had to do was networking and creating a user account to replace the default one. 
