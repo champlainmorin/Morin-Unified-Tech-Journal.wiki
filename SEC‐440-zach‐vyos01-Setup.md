@@ -15,11 +15,11 @@ I rebooted into GRUB and chose Lost Password Change in order to change the vyos 
 
 * `set high-availability vrrp group WAN vrid 158`
 * `set high-availability vrrp group WAN interface eth0`
-`set high-availability vrrp group WAN address 10.0.17.108/24`
-`set high-availability vrrp group WAN priority 200` # Have a higher priority to make it the master firewall.
-`commit` 
-`save`
-`run show vrrp`
+* `set high-availability vrrp group WAN address 10.0.17.108/24`
+* `set high-availability vrrp group WAN priority 200` # Have a higher priority to make it the master firewall.
+* `commit` 
+* `save`
+* `run show vrrp` This command shows the configuration of the VRRP.
 
 `set high-availability vrrp group LAN vrid 10`
 `set high-availability vrrp group LAN interface eth1`
