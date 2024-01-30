@@ -1,1 +1,6 @@
 # Setting up web01
+To begin, we need to get the web01 server online, and we can do this through trusty nmtui.
+* sudo nmtui
+
+Then we have to configure it like so:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/2947a66b-c10b-4370-bd3c-e6f95e338c3c)
