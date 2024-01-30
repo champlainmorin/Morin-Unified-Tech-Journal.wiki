@@ -37,5 +37,9 @@ I rebooted into GRUB and chose Lost Password Change in order to change the vyos 
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/3bd023dc-0a3c-486c-a46f-147a8abf034e)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/5cb5f66d-32ed-475c-98f0-ec854004d8f6)
 
+# Setting up DNS on vyos:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/edecd3af-f203-4d28-a967-ba1fbd6701ce)
+
+
 
 
