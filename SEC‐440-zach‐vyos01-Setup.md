@@ -21,6 +21,8 @@ I rebooted into GRUB and chose Lost Password Change in order to change the vyos 
 * `save`
 * `run show vrrp` This command shows the configuration of the VRRP.
 
+
+
 * `set high-availability vrrp group LAN vrid 10`
 * `set high-availability vrrp group LAN interface eth1`
 * `set high-availability vrrp group LAN address 10.0.5.1/24`
