@@ -41,6 +41,13 @@ Run through the google-authenticator setup that is documented here: [Digital Oce
 Using the following command to append this line to sshd `auth required pam_google_authenticator.so nullok`:
 * sudo vim /etc/pam.d/sshd
 
+Now to set up SSHD to work with this new authentication method, so we start by opening sshd_config:
+* sudo vim /etc/ssh/sshd_config
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/48f8102a-4169-4c2b-bcde-f003bfd1123c)
+
+Make sure that `ChallengeResponseAuthentication` is set to yes.
+
+
 ## Setting up Firewall Rules
 
 All that is left to do is to allow for the host based firewall to accept in requests from the public for the webserver. This can be done with the following commands:
