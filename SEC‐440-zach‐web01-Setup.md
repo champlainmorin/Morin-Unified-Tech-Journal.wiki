@@ -17,3 +17,9 @@ After that, it is finally time to install httpd in order to get Apache on the sy
 
 And also make sure to enable and start it:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/87883e4d-3048-407a-bd6f-058e058f10ca)
+
+## Setting up Firewall Rules
+
+All that is left to do is to allow for the host based firewall to accept in requests from the public for the webserver. This can be done with the following commands:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/2f27c01e-1893-47aa-bf33-0cbc29d86ae1)
+
