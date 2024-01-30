@@ -38,6 +38,9 @@ Then you have to install Google Authenticator.
 
 Run through the google-authenticator setup that is documented here: [Digital Ocean Centos 7 Google SSH](https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-7#step-1-installing-google-s-pam)
 
+Using the following command to append this line to sshd `auth required pam_google_authenticator.so nullok`:
+* sudo vim /etc/pam.d/sshd
+
 ## Setting up Firewall Rules
 
 All that is left to do is to allow for the host based firewall to accept in requests from the public for the webserver. This can be done with the following commands:
