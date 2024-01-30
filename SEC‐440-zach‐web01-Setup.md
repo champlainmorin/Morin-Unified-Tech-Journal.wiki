@@ -48,6 +48,8 @@ Now to set up SSHD to work with this new authentication method, so we start by o
 
 Make sure that `ChallengeResponseAuthentication` is set to yes.
 
+Now restart sshd with the simple:
+* sudo systemctl restart sshd
 
 ## Setting up Firewall Rules
 
