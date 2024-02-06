@@ -20,3 +20,8 @@
 * set nat destination rule 30 description OPT-HTTP>>WEB01
 * set nat destination rule 30 inbound-interface eth0
 * commit; save
+
+# Configuring Ubuntu Netplan
+As root, open /etc/netplan/00-installer-config.yaml in order to configure networking:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/654aa00a-71a8-445b-a3e5-4f5b12b9713b)
+
