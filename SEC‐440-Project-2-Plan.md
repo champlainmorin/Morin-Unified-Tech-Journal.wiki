@@ -16,6 +16,6 @@
 * set nat source rule 40 outbound-interface eth0
 * set nat source rule 40 source address 10.0.6.0/24
 * set nat source rule 40 translation address masquerade
-* set nat destination rule 20 translation address 10.0.6.10
-* set nat destination rule 20 description "HTTP to Web01 from OPT"
+* set nat destination rule 30 translation address 10.0.6.10
+* set nat destination rule 30 description "HTTP to Web01 from OPT"
 * commit; save
