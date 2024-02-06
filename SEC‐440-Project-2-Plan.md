@@ -35,3 +35,7 @@ I appended to /etc/haproxy/haproxy.cfg:
 # Setting up VRRP on Ubuntu
 * `sudo apt install keepalived`
 
+Then create this config file in the specified location and restart the service:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/86e1dda9-3b29-467d-92e5-0cff78f1a6da)
+
+
