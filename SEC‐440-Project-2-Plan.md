@@ -35,6 +35,9 @@ Above is ha01 and below is ha02:
 I appended to /etc/haproxy/haproxy.cfg:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/d7d37633-45db-4b05-ac1d-e91b7ed5b63a)
 
+Then run:
+* `sudo systemctl restart haproxy`
+
 # Setting up VRRP on Ubuntu
 * `sudo apt install keepalived`
 
