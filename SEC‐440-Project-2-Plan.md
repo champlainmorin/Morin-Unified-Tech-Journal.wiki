@@ -49,7 +49,7 @@ Above is ha01 and below is ha02:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/d02d81c6-7b61-4772-8ecb-382105db612a)
 
 
-# HAProxy
+# HAProxy (Same for both ha01 and ha02)
 * sudo apt install haproxy
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/3c567b42-4efd-41fb-b6d5-132b6ef14164)
 
