@@ -25,7 +25,7 @@
 As root, open /etc/netplan/00-installer-config.yaml in order to configure networking:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/654aa00a-71a8-445b-a3e5-4f5b12b9713b)
 Above is ha01 and below is ha02:
-![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/edccc334-f827-4ec4-8fca-334fef705fed)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/d02d81c6-7b61-4772-8ecb-382105db612a)
 
 
 # HAProxy
