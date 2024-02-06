@@ -12,13 +12,13 @@
 * set high-availability vrrp group OPT priority 200
 * set service dns forwarding allow-from 10.0.6.0/24
 * set service dns forwarding listen-address 10.0.6.1
-* set nat source rule 40 description "OPT>>WAN"
+* `set nat source rule 40 description "OPT>>WAN"` For getting ha01 and ha02 to the internet.
 * set nat source rule 40 outbound-interface eth0
 * set nat source rule 40 source address 10.0.6.0/24
 * set nat source rule 40 translation address masquerade
-* set nat destination rule 30 translation address 10.0.6.10
-* set nat destination rule 30 description OPT-HTTP>>WEB01
-* set nat destination rule 30 inbound-interface eth0
+* `set nat destination rule 10 translation address 10.0.6.10` updates the original rule.
+* set nat destination rule 10 description HTTP>>OPT>>WEB01-02
+* set nat destination rule 10 inbound-interface eth0
 * commit; save
 
 # Configuring Ubuntu Netplan
