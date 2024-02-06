@@ -29,3 +29,7 @@ As root, open /etc/netplan/00-installer-config.yaml in order to configure networ
 * sudo apt install haproxy
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/3c567b42-4efd-41fb-b6d5-132b6ef14164)
 
+I appended to /etc/haproxy/haproxy.cfg:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/d7d37633-45db-4b05-ac1d-e91b7ed5b63a)
+
+
