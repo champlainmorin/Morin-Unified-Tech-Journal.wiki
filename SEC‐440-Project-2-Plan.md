@@ -2,6 +2,7 @@
 * Step 2 is reconfiguring the web01 machine to have the hostname displayed on the index HTML page.
 * Step 3 is setting up the new web02 machine.
 
+# Config for Vyos01
 
 * set interfaces ethernet eth2 address 10.0.6.2/24
 * set interfaces ethernet eth2 description OPT
