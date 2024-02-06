@@ -50,7 +50,7 @@ Above is ha01 and below is ha02:
 
 
 # HAProxy (Same for both ha01 and ha02)
-* sudo apt install haproxy
+* `sudo apt install haproxy`
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/3c567b42-4efd-41fb-b6d5-132b6ef14164)
 
 I appended to /etc/haproxy/haproxy.cfg:
