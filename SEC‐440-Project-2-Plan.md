@@ -43,5 +43,8 @@ Then run:
 
 Then create this config file in the specified location and restart the service:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/86e1dda9-3b29-467d-92e5-0cff78f1a6da)
+Above is for ha01 and below is ha02:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/edfc6120-9098-4425-93ca-f13f6009c537)
+
 
 
