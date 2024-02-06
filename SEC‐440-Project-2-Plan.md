@@ -21,6 +21,25 @@
 * `set nat destination rule 10 inbound-interface eth0`
 * `commit; save`
 
+# Config for Vyos02
+
+* `set interfaces ethernet eth2 address 10.0.6.3/24`
+* `set interfaces ethernet eth2 description OPT`
+* `set high-availability vrrp group OPT vrid 20`
+* `set high-availability vrrp group OPT interface eth2`
+* `set high-availability vrrp group OPT address 10.0.6.1/24`
+* `set high-availability vrrp group OPT priority 100`
+* `set service dns forwarding allow-from 10.0.6.0/24`
+* `set service dns forwarding listen-address 10.0.6.1`
+* `set nat source rule 40 description "OPT>>WAN"` For getting ha01 and ha02 to the internet.
+* `set nat source rule 40 outbound-interface eth0`
+* `set nat source rule 40 source address 10.0.6.0/24`
+* `set nat source rule 40 translation address masquerade`
+* `set nat destination rule 10 translation address 10.0.6.10` updates the original rule.
+* `set nat destination rule 10 description HTTP>>OPT>>WEB01-02`
+* `set nat destination rule 10 inbound-interface eth0`
+* `commit; save`
+
 # Configuring Ubuntu Netplan
 As root, open /etc/netplan/00-installer-config.yaml in order to configure networking:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/654aa00a-71a8-445b-a3e5-4f5b12b9713b)
