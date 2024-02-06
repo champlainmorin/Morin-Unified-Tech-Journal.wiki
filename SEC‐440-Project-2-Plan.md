@@ -1,3 +1,20 @@
 * Firstly, set up the two new OPT firewalls correctly, that is step one. 
 * Step 2 is reconfiguring the web01 machine to have the hostname displayed on the index HTML page.
 * Step 3 is setting up the new web02 machine.
+
+
+* set interfaces ethernet eth2 address 10.0.6.2/24
+* set interfaces ethernet eth2 description OPT
+* set high-availability vrrp group OPT vrid 20
+* set high-availability vrrp group OPT interface eth2
+* set high-availability vrrp group OPT address 10.0.6.1/24
+* set high-availability vrrp group OPT priority 200
+* set service dns forwarding allow-from 10.0.6.0/24
+* set service dns forwarding listen-address 10.0.6.1
+* set nat source rule 40 description "OPT>>WAN"
+* set nat source rule 40 outbound-interface eth0
+* set nat source rule 40 source address 10.0.6.0/24
+* set nat source rule 40 translation address masquerade
+* set nat destination rule 20 translation address 10.0.6.10
+* set nat destination rule 20 description "HTTP to Web01 from OPT"
+* commit; save
