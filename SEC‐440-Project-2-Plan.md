@@ -32,4 +32,6 @@ As root, open /etc/netplan/00-installer-config.yaml in order to configure networ
 I appended to /etc/haproxy/haproxy.cfg:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/d7d37633-45db-4b05-ac1d-e91b7ed5b63a)
 
+# Setting up VRRP on Ubuntu
+* `sudo apt install keepalived`
 
