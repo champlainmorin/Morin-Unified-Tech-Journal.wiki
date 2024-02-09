@@ -16,4 +16,6 @@ Then in the ESXI, click on the VM and go to "Edit settings" and make sure to dis
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/83331387-4882-4e91-aaf9-5a190aea3f5f)
 
 # Setting up the Domain Controller
+Firstly, let's move the VM to my local network and then configure the networking for the VM in Windows:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/17aa21a3-7e2d-48e4-9b6a-454bf9478020)
 
