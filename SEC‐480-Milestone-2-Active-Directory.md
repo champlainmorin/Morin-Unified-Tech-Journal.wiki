@@ -10,4 +10,7 @@ In the ESXI website, make sure to click on the VM you want to install the tools 
 # Sysprepping the Domain Controller
 On the machine to be sysprepped, download the following file (using the `curl` command with the `-o` flag specifying an output file) https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/windows-prep.ps1 and then uncomment all of the lines pertaining to the creation of a deployer user. Then run the script in Powershell. This should result in the shutting down of the VM:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/6cf7c625-bce8-4a2a-8880-2f84c1b618d8)
+Then in the ESXI, click on the VM and go to "Edit settings" and make sure to disconnect any not necessary additional drives like the ISO file. After that, right click on the VM again and go to "Screenshots" and take a screenshot:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/83331387-4882-4e91-aaf9-5a190aea3f5f)
+
 
