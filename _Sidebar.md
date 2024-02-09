@@ -11,3 +11,4 @@ SEC-480 (ETH-Hack2) Pages:
 
 SEC-480 (DevOps) Pages:
 * [Setting Up the Environment](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90480-Setting-Up-the-Environment)
+* [Active Directory Setup](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90480-Milestone-2-Active-Directory)
