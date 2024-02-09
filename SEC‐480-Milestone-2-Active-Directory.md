@@ -28,3 +28,7 @@ Now we can SSH into the computer from our xubuntu-wan virtual machine:
 Here is how to install Domain Services via Powershell:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/2516d0ab-660a-40c8-a448-c6f15ca9d765)
 
+## Setting up DNS
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/e357684e-cefb-4648-b0d2-18e645ef8aaf)
+
+
