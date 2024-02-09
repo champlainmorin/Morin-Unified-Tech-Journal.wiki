@@ -3,4 +3,7 @@ Open Powershell and run `sconfig` to get this menu:
 Then make changes to set updates to manual only, set the date and time to USA Eastern, and then run the updater. The last of these can be done by selecting option 6 and looks like this:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/66bed2ac-9832-4889-bbe4-131bbca42b27)
 # Installing VMWare Tools
+In the ESXI website, make sure to click on the VM you want to install the tools on and then follow the prompt that comes up for installing the VMWare tools.
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/f935bad3-2e28-44fc-9515-c52d12551c4b)
+# Sysprepping the Domain Controller
+On the machine to be sysprepped, download the following file https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/windows-prep.ps1 and then uncomment all of the lines pertaining to the creation of a deployer user.
