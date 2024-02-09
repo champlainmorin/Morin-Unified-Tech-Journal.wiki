@@ -19,6 +19,7 @@ Then in the ESXI, click on the VM and go to "Edit settings" and make sure to dis
 Firstly, let's move the VM to my local network and then configure the networking for the VM in Windows:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/17aa21a3-7e2d-48e4-9b6a-454bf9478020)
 I then renamed the computer to something more memorable and descriptive:
-![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/3ab2e9b1-41ec-4f3d-9ef6-93cbbc95cb92)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/36bb45ac-8a29-4728-a101-fa39a1896c0b)
+
 
 
