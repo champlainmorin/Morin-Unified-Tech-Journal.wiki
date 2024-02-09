@@ -25,4 +25,6 @@ I then renamed the computer to something more memorable and descriptive:
 Now we can SSH into the computer from our xubuntu-wan virtual machine:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/883ddc51-d47f-4049-ab3c-ebd0fe130bf3)
 
+Here is how to install Domain Services via Powershell:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/2516d0ab-660a-40c8-a448-c6f15ca9d765)
 
