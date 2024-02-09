@@ -1,3 +1,5 @@
+# Initial Setup
+Create a basic VM with thin provisioning for storage and an ISO for Windows, along with making sure it has an internet connection. Then go through the installation process, but when it asks you for a password, instead input `CTRL+SHIFT+F3` to enter audit mode.
 Open Powershell and run `sconfig` to get this menu:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/362386da-2ac1-4b2c-86f8-a3958bfdf300)
 Then make changes to set updates to manual only, set the date and time to USA Eastern, and then run the updater. The last of these can be done by selecting option 6 and looks like this:
