@@ -36,3 +36,5 @@ Here is some of the DNS pointers and Domain Admin user account creation:
 
 ## Setting up DHCP
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/6b33db1c-7e8c-4916-a16a-decbc0173cb2)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/9c64b5fe-fda4-4b7b-8837-e79cf69d2147)
+
