@@ -22,5 +22,7 @@ Firstly, let's move the VM to my local network and then configure the networking
 I then renamed the computer to something more memorable and descriptive:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/36bb45ac-8a29-4728-a101-fa39a1896c0b)
 
+Now we can SSH into the computer from our xubuntu-wan virtual machine:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/883ddc51-d47f-4049-ab3c-ebd0fe130bf3)
 
 
