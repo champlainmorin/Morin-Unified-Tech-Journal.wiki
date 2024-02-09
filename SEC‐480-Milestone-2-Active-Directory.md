@@ -4,13 +4,16 @@ Open Powershell and run `sconfig` to get this menu:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/362386da-2ac1-4b2c-86f8-a3958bfdf300)
 Then make changes to set updates to manual only, set the date and time to USA Eastern, and then run the updater. The last of these can be done by selecting option 6 and looks like this:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/66bed2ac-9832-4889-bbe4-131bbca42b27)
+
 # Installing VMWare Tools
 In the ESXI website, make sure to click on the VM you want to install the tools on and then follow the prompt that comes up for installing the VMWare tools.
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/f935bad3-2e28-44fc-9515-c52d12551c4b)
+
 # Sysprepping the Domain Controller
 On the machine to be sysprepped, download the following file (using the `curl` command with the `-o` flag specifying an output file) https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/windows-prep.ps1 and then uncomment all of the lines pertaining to the creation of a deployer user. Then run the script in Powershell. This should result in the shutting down of the VM:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/6cf7c625-bce8-4a2a-8880-2f84c1b618d8)
 Then in the ESXI, click on the VM and go to "Edit settings" and make sure to disconnect any not necessary additional drives like the ISO file. After that, right click on the VM again and go to "Screenshots" and take a screenshot:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/83331387-4882-4e91-aaf9-5a190aea3f5f)
 
+# Setting up the Domain Controller
 
