@@ -39,4 +39,8 @@ Here is some of the DNS pointers and Domain Admin user account creation:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/9c64b5fe-fda4-4b7b-8837-e79cf69d2147)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/155b8680-2ce5-4d01-9f04-363fcc68fb19)
 
+## Setting up RDP
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/633e9d34-b9f3-4a55-9ccd-bd1c581f4ee2)
+
+
 
