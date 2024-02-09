@@ -8,4 +8,6 @@ Then make changes to set updates to manual only, set the date and time to USA Ea
 In the ESXI website, make sure to click on the VM you want to install the tools on and then follow the prompt that comes up for installing the VMWare tools.
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/f935bad3-2e28-44fc-9515-c52d12551c4b)
 # Sysprepping the Domain Controller
-On the machine to be sysprepped, download the following file (using the `curl` command with the `-o` flag specifying an output file) https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/windows-prep.ps1 and then uncomment all of the lines pertaining to the creation of a deployer user. Then run the script in Powershell.
+On the machine to be sysprepped, download the following file (using the `curl` command with the `-o` flag specifying an output file) https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/windows-prep.ps1 and then uncomment all of the lines pertaining to the creation of a deployer user. Then run the script in Powershell. This should result in the shutting down of the VM:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/6cf7c625-bce8-4a2a-8880-2f84c1b618d8)
+
