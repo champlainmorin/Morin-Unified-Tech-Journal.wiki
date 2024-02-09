@@ -31,4 +31,5 @@ Here is how to install Domain Services via Powershell:
 ## Setting up DNS
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/e357684e-cefb-4648-b0d2-18e645ef8aaf)
 
-
+Here is some of the DNS pointers and Domain Admin user account creation:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/da0f36f2-eee3-49a9-a1a3-7884508b8215)
