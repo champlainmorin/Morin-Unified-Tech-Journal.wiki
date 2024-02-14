@@ -42,6 +42,8 @@ Here is some of the DNS pointers and Domain Admin user account creation:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/155b8680-2ce5-4d01-9f04-363fcc68fb19)
 
 ## Setting up RDP
+There really isn't a nicer way to implement RDP, so I had to just edit the Registry and change the firewall.
+
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/633e9d34-b9f3-4a55-9ccd-bd1c581f4ee2)
 
 
