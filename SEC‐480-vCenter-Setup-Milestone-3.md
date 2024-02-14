@@ -1,3 +1,7 @@
+Make sure to attach the right ISO to the xubuntu-wan system!
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/8b10b7d1-4ce2-4fb7-89b6-b9d74dc4b285)
+
+
 # Installing vCenter from xubuntu-wan to ESXI Host
 
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/3ba88c4a-f915-4fe2-b443-c12fabf1c24e)
