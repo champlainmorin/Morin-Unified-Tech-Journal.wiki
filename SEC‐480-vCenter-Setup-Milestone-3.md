@@ -27,3 +27,7 @@ I had to use a more secure password for the login credentials here:
 
 ## Step 8
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/e2acd25a-3107-4555-bd9c-a7eaa79e5e58)
+
+## Stage 1 Complete!
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/b77f1485-2784-46e2-b0ad-0fe4cdfbbfa8)
+
