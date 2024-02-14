@@ -37,4 +37,8 @@ I had to use a more secure password for the login credentials here:
 ## Step 2
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/b6b26fa2-e829-4124-9406-0962e9415744)
 
+## Step 3
+Used my more secure password again as there are more strict password requirements:
+
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/5d4c0135-06c4-4aaf-a698-1effed69d963)
 
