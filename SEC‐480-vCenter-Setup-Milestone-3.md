@@ -9,6 +9,7 @@ Make sure to attach the right ISO to the xubuntu-wan system!
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/eeb1aa3c-9a3f-4663-a767-b9c3ce43d256)
 
 Click yes to the prompt below:
+
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/0b826a70-1c2a-4aad-888e-3f4b04b5fe88)
 
 ## Step 4
