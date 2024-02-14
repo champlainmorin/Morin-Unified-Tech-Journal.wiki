@@ -7,3 +7,5 @@ Click yes to the prompt below:
 
 I had to use a more secure password for the login credentials here:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/d7a2aec8-21c8-4f2c-8a3e-c68bc573206d)
+
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/612b983f-36d1-41dc-8d95-710ebf3d2f15)
