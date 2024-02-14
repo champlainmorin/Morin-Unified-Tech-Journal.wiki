@@ -3,3 +3,6 @@
 
 Click yes to the prompt below:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/0b826a70-1c2a-4aad-888e-3f4b04b5fe88)
+
+
+I had to use a more secure password for the login credentials here:
