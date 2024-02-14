@@ -1,3 +1,5 @@
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/3ba88c4a-f915-4fe2-b443-c12fabf1c24e)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/eeb1aa3c-9a3f-4663-a767-b9c3ce43d256)
+
+Click yes to the prompt below:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/0b826a70-1c2a-4aad-888e-3f4b04b5fe88)
