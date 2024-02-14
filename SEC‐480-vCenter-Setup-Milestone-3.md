@@ -31,6 +31,10 @@ I had to use a more secure password for the login credentials here:
 ## Stage 1 Complete!
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/b77f1485-2784-46e2-b0ad-0fe4cdfbbfa8)
 
-## Stage 2 Begins
+# Stage 2 Begins
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/b29a1001-2357-4b46-921d-4c5343d8d2ce)
+
+## Step 2
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/b6b26fa2-e829-4124-9406-0962e9415744)
+
 
