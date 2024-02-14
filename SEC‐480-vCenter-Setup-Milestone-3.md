@@ -42,3 +42,9 @@ Used my more secure password again as there are more strict password requirement
 
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/5d4c0135-06c4-4aaf-a698-1effed69d963)
 
+## Step 4
+I opted out of the CEIP.
+
+## Step 5
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/0493a247-475f-4598-8d96-79cea0b70616)
+
