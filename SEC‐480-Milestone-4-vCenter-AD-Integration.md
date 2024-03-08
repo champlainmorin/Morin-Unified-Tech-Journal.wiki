@@ -4,6 +4,8 @@
 
 ## Setting Up New User Accounts
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/6adca083-37bd-4394-9108-192894e3f5f5)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/bfcf5521-0d25-4deb-aed0-0b530ef06e17)
+
 
 
 ## Installing AD Certificate Authority
