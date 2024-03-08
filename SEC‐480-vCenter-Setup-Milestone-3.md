@@ -61,4 +61,9 @@ Make sure the login credentials are:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/79015915-e207-4911-8d11-48647a5c2747)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/5ff003e9-4b4e-4c3b-aa4d-fc1868a17dbf)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/0b7811d9-3a8e-4c83-8fa7-19c36434845b)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/6d892d03-ce41-449b-8326-eae8f0a47eee)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/aaa8ad96-f7e2-44cd-ab71-a20b235f767f)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/65093d2a-1ad4-4e4b-9813-5ff646d39a62)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/47aa1dd2-a760-44ca-870e-2e803ccfd038)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/5db7fabf-208a-4b41-b0bc-106420853b18)
 
