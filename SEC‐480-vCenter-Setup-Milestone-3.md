@@ -55,5 +55,6 @@ Make sure the login credentials are:
 ## Setting up ESXI and vSphere
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/ca61e065-2d2a-4ade-9e4e-12e7ea08fce3)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/c26d488a-b3bb-4841-98a3-69d0d8c50584)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/8abbde53-4965-4dc0-9be6-10f096ef9d40)
 
 
