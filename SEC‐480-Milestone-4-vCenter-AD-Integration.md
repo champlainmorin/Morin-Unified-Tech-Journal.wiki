@@ -2,12 +2,6 @@
 ## SSH'ing into the Domain Controller
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/e141256f-eb1f-4355-bdf7-209c918d3655)
 
-## Setting Up New User Accounts
-![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/6adca083-37bd-4394-9108-192894e3f5f5)
-![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/bfcf5521-0d25-4deb-aed0-0b530ef06e17)
-
-
-
 ## Installing AD Certificate Authority
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/44b5b09e-fa49-420c-852c-d6054a2ca044)
 Restart the Domain Controller after this step.
@@ -18,6 +12,13 @@ I am creating a new OU for all user accounts here:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/466c5ae2-33cc-467f-bc02-7c7cffc14695)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/a5a3f486-3a4c-4c30-98cb-11018f100612)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/cfd3fbfb-88c3-4313-9249-3d0d304c4fc3)
+
+## Setting Up New User Accounts
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/6adca083-37bd-4394-9108-192894e3f5f5)
+
+## Setting Up New Security Group
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/25e1629e-bad0-438a-9ba9-c5592d2e7e43)
+
 
 ## vCenter Joining AD
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/f8e3e422-a934-4f76-9f1b-50c00a3be31a)
