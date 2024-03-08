@@ -27,3 +27,7 @@ Have to reboot the node for the AD join to take effect.
 After waiting an inordinate amount of time for the website to come back online, you go over to Configuration again in the Administration tab, and go to Identity Provider:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/efc027a2-c1e7-40ab-8d9f-5ea8d72095f0)
 
+## Getting the Certificate from DC
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/9326dd23-8807-419f-b14e-9fac6bb77c56)
+Copied the `BEGIN CERTIFICATE` line all the way to the `END CERTIFICATE` line, inclusively, and put it in a file called `ldapcert.cert`.
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/69b3d9f4-87b2-4964-a66c-5cfb91dfe98c)
