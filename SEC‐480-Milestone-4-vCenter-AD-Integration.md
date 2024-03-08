@@ -3,3 +3,8 @@
 
 ## Installing AD Certificate Authority
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/44b5b09e-fa49-420c-852c-d6054a2ca044)
+
+## Setting Up a New Organizational Unit (OU)
+I am creating a new OU for all user accounts here:
+
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/466c5ae2-33cc-467f-bc02-7c7cffc14695)
