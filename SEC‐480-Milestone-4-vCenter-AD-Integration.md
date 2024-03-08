@@ -34,3 +34,7 @@ After waiting an inordinate amount of time for the website to come back online, 
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/9326dd23-8807-419f-b14e-9fac6bb77c56)
 Copied the `BEGIN CERTIFICATE` line all the way to the `END CERTIFICATE` line, inclusively, and put it in a file called `ldapcert.cert`.
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/eddcdb96-261d-4583-b586-df671b81ea79)
+
+## Adding Identity Source to vCenter
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/f8673bd1-3428-41c4-8450-fbbb089b7afb)
+
