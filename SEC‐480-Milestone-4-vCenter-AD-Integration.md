@@ -18,4 +18,6 @@ I am creating a new OU for all user accounts here:
 Have to reboot the node for the AD join to take effect.
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/2f34dd4c-0ef5-4655-92ec-70af93559fcc)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/5755effa-092b-4330-920a-01a8e5c0ad7b)
+After waiting an inordinate amount of time for the website to come back online, you go over to Configuration again in the Administration tab, and go to Identity Provider:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/efc027a2-c1e7-40ab-8d9f-5ea8d72095f0)
 
