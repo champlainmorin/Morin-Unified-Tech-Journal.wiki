@@ -13,3 +13,4 @@ SEC-480 (DevOps) Pages:
 * [Setting Up the Environment](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90480-Setting-Up-the-Environment)
 * [Active Directory Setup](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90480-Active-Directory-Milestone-2)
 * [vCenter Setup](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90480-vCenter-Setup-Milestone-3)
+* [vCenter AD Integration](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90480-Milestone-4-vCenter-AD-Integration)
