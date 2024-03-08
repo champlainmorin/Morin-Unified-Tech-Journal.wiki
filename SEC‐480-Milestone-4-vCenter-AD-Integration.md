@@ -30,4 +30,4 @@ After waiting an inordinate amount of time for the website to come back online, 
 ## Getting the Certificate from DC
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/9326dd23-8807-419f-b14e-9fac6bb77c56)
 Copied the `BEGIN CERTIFICATE` line all the way to the `END CERTIFICATE` line, inclusively, and put it in a file called `ldapcert.cert`.
-![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/69b3d9f4-87b2-4964-a66c-5cfb91dfe98c)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/eddcdb96-261d-4583-b586-df671b81ea79)
