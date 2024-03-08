@@ -57,4 +57,6 @@ Make sure the login credentials are:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/c26d488a-b3bb-4841-98a3-69d0d8c50584)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/8abbde53-4965-4dc0-9be6-10f096ef9d40)
 
+## Adding a Host
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/79015915-e207-4911-8d11-48647a5c2747)
 
