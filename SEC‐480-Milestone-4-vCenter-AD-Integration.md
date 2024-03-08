@@ -1,6 +1,10 @@
 # SSH'ing into Domain Controller
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/e141256f-eb1f-4355-bdf7-209c918d3655)
 
+## Setting Up New User Accounts
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/6adca083-37bd-4394-9108-192894e3f5f5)
+
+
 ## Installing AD Certificate Authority
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/44b5b09e-fa49-420c-852c-d6054a2ca044)
 
