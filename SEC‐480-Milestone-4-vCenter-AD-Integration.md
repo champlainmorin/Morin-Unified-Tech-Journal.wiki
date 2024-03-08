@@ -15,3 +15,6 @@ I am creating a new OU for all user accounts here:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/f8e3e422-a934-4f76-9f1b-50c00a3be31a)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/ef940c09-9ada-4c2e-ab03-5004cbbe9515)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/30910d85-a421-4d8b-a9ac-9c0aebdbb49d)
+Have to reboot the node for the AD join to take effect.
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/2f34dd4c-0ef5-4655-92ec-70af93559fcc)
+
