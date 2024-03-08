@@ -12,4 +12,4 @@ I am creating a new OU for all user accounts here:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/cfd3fbfb-88c3-4313-9249-3d0d304c4fc3)
 
 ## vCenter Joining AD
-![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/bea76def-fcf5-4979-9ab2-2d43093acc8e)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/f8e3e422-a934-4f76-9f1b-50c00a3be31a)
