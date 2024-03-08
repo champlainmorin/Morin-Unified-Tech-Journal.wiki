@@ -48,3 +48,8 @@ I opted out of the CEIP.
 ## Step 5
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/0493a247-475f-4598-8d96-79cea0b70616)
 
+# Logging into vCenter:
+Make sure the login credentials are:
+`administrator@vsphere.local` for the username.
+
+
