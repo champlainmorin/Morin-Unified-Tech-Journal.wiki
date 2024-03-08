@@ -52,4 +52,6 @@ I opted out of the CEIP.
 Make sure the login credentials are:
 `administrator@vsphere.local` for the username.
 
+## Setting up ESXI and vSphere
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/ca61e065-2d2a-4ade-9e4e-12e7ea08fce3)
 
