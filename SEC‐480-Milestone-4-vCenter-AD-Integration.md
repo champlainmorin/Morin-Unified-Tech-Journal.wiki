@@ -75,5 +75,7 @@ Then make sure to configure Powershell with the above commands.
 # Milestone 4.3
 Create a new folder for PROD (production), and BASEVM (self-explanatory).
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/842b0484-6d27-4504-bb6f-7c10eeba2cef)
+Then put the corresponding VMs in the proper folders, the base VMs in the BASEVM folder and the currently in use VMs in the PROD folder:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/555e65a6-1d8a-4e48-8fc7-f11b8496e9d9)
 
 
