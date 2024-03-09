@@ -56,4 +56,5 @@ The command to move your domain user is the following: `Get-ADUser -Identity zac
 # Milestone 4.2
 On my `xubuntu-wan` machine, I ran the following:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/97e31fdf-d858-4142-9729-0d86dfcdc78c)
+`sudo apt install ansible`
 
