@@ -84,3 +84,7 @@ I then ran the RangeControl script to prep the machine for being cloned with the
 `wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-server.sh && sudo bash ubuntu-server.sh`
 
 All that's left now is to simply shutdown the machine, make a snapshot, and then clone the VM.
+
+## Linked Cloning Ubuntu VM
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/fd0aecce-cdf0-4b6c-83e9-f273c1854936)
+
