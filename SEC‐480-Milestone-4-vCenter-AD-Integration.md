@@ -73,6 +73,7 @@ Then make sure to configure Powershell with the above commands.
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/76327a1c-7f85-4fb8-ad0e-eb9c21d77cc6)
 
 # Milestone 4.3
+Create a new folder for PROD (production), and BASEVM (self-explanatory).
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/842b0484-6d27-4504-bb6f-7c10eeba2cef)
 
 
