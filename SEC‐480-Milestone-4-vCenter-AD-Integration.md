@@ -47,4 +47,7 @@ Copied the `BEGIN CERTIFICATE` line all the way to the `END CERTIFICATE` line, i
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/fb6d7a77-10fa-4306-8ef9-f97b59556b73)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/282de0ba-ce64-4a00-9703-159aead0b1a0)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/cdacea88-5df6-44ab-b5f2-c0ed1a674904)
+After that, make sure to restart the vCenter machine, and also make sure that your user is added to the security group:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/a3a998e6-75a4-4bd0-a3ea-b033d06d2520)
+
 
