@@ -77,5 +77,7 @@ Create a new folder for PROD (production), and BASEVM (self-explanatory).
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/842b0484-6d27-4504-bb6f-7c10eeba2cef)
 Then put the corresponding VMs in the proper folders, the base VMs in the BASEVM folder and the currently in use VMs in the PROD folder:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/555e65a6-1d8a-4e48-8fc7-f11b8496e9d9)
-Now, create a VM for Ubuntu, the same way we created the Xubuntu machine in the first milestone. Then put that VM in the BASEVM folder.
+Now, create a VM for Ubuntu, the same way we created the Xubuntu machine in the first milestone. Then put that VM in the BASEVM folder. On the new Ubuntu machine as root, I ran the following commands for disabling IPv6:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/28a7f044-c46f-4b8e-9868-9c1bce175dc3)
+
 
