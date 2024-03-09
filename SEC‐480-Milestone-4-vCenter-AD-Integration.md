@@ -61,3 +61,6 @@ On my `xubuntu-wan` machine, I ran the following:
 The above is to install Powershell, then use the command `pwsh` to enter it.
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/6e6d52e1-5ec0-4a64-9ef6-f314af31e660)
 Then make sure to configure Powershell with the above commands.
+## Connecting to VI Server vioa Powershell
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/02624548-ce45-400f-a4bc-684e6fd82793)
+
