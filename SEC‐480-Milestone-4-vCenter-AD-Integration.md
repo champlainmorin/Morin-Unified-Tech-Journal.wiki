@@ -13,7 +13,7 @@ I am creating a new OU for all user accounts here:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/a5a3f486-3a4c-4c30-98cb-11018f100612)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/cfd3fbfb-88c3-4313-9249-3d0d304c4fc3)
 
-**CORRECTED OU LAYOUT IS BELOW:**
+### **CORRECTED OU LAYOUT IS BELOW:**
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/08306c9c-b928-42b2-a59d-fd0e4d979e44)
 
 
