@@ -79,5 +79,8 @@ Then put the corresponding VMs in the proper folders, the base VMs in the BASEVM
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/555e65a6-1d8a-4e48-8fc7-f11b8496e9d9)
 Now, create a VM for Ubuntu, the same way we created the Xubuntu machine in the first milestone. Then put that VM in the BASEVM folder. On the new Ubuntu machine as root, I ran the following commands for disabling IPv6:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/28a7f044-c46f-4b8e-9868-9c1bce175dc3)
+I then ran the RangeControl script to prep the machine for being cloned with the following command:
+
+`wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-server.sh && sudo bash ubuntu-server.sh`
 
 
