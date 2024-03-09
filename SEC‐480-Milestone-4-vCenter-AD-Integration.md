@@ -89,3 +89,6 @@ All that's left now is to simply shutdown the machine, make a snapshot, and then
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/fd0aecce-cdf0-4b6c-83e9-f273c1854936)
 Then put the new `awx` VM onto the right network with the following commands:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/495509f6-ec93-415d-b596-856d14f69f97)
+The following image shows the new `awx` VM getting an IP address via DHCP and is able to ping DNS records correctly:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/61e29ed4-7b45-4f2c-b2a7-401e6ca22b21)
+
