@@ -43,3 +43,6 @@ Copied the `BEGIN CERTIFICATE` line all the way to the `END CERTIFICATE` line, i
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/f8673bd1-3428-41c4-8450-fbbb089b7afb)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/90c47172-004e-46ae-8a76-abddac547733)
 
+## Adding AD Security Group to Administrators on vCenter
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/fb6d7a77-10fa-4306-8ef9-f97b59556b73)
+
