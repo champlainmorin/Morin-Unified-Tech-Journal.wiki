@@ -41,4 +41,5 @@ Copied the `BEGIN CERTIFICATE` line all the way to the `END CERTIFICATE` line, i
 
 ## Adding Identity Source to vCenter
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/f8673bd1-3428-41c4-8450-fbbb089b7afb)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/90c47172-004e-46ae-8a76-abddac547733)
 
