@@ -72,3 +72,7 @@ Then make sure to configure Powershell with the above commands.
 ## Creating a Linked Clone of 480-fw (pFsense)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/76327a1c-7f85-4fb8-ad0e-eb9c21d77cc6)
 
+# Milestone 4.3
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/842b0484-6d27-4504-bb6f-7c10eeba2cef)
+
+
