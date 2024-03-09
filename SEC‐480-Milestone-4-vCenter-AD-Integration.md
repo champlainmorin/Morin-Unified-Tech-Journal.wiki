@@ -49,5 +49,8 @@ Copied the `BEGIN CERTIFICATE` line all the way to the `END CERTIFICATE` line, i
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/cdacea88-5df6-44ab-b5f2-c0ed1a674904)
 After that, make sure to restart the vCenter machine, and also make sure that your user is added to the security group:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/a3a998e6-75a4-4bd0-a3ea-b033d06d2520)
+Also make sure to move your Domain Admin user to the `Accounts` OU if that hasn't been done yet. Then you should be able to log into vCenter with your domain user credentials.
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/ee7b1646-2753-4898-9912-75d39b731987)
+The command to move your domain user is the following: `Get-ADUser -Identity zach-adm | Move-ADObject -TargetPath "OU=Accounts,OU=480,DC=morin,DC=local"`
 
 
