@@ -54,4 +54,6 @@ Also make sure to move your Domain Admin user to the `Accounts` OU if that hasn'
 The command to move your domain user is the following: `Get-ADUser -Identity zach-adm | Move-ADObject -TargetPath "OU=Accounts,OU=480,DC=morin,DC=local"`
 
 # Milestone 4.2
+On my `xubuntu-wan` machine, I ran the following:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/97e31fdf-d858-4142-9729-0d86dfcdc78c)
 
