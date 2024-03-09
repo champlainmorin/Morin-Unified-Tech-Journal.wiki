@@ -87,4 +87,5 @@ All that's left now is to simply shutdown the machine, make a snapshot, and then
 
 ## Linked Cloning Ubuntu VM
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/fd0aecce-cdf0-4b6c-83e9-f273c1854936)
-
+Then put the new `awx` VM onto the right network with the following commands:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/495509f6-ec93-415d-b596-856d14f69f97)
