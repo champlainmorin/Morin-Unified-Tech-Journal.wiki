@@ -58,5 +58,5 @@ On my `xubuntu-wan` machine, I ran the following:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/97e31fdf-d858-4142-9729-0d86dfcdc78c)
 `sudo apt install ansible`
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/23f994b8-65fa-4581-9039-c520842660b6)
-
+The above is to install Powershell, then use the command `pwsh` to enter it.
 
