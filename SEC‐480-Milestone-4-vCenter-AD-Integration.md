@@ -66,10 +66,11 @@ Then make sure to configure Powershell with the above commands.
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/02624548-ce45-400f-a4bc-684e6fd82793)
 
 
-## Creating a Linked Clone of DC01 (Windows Server GUI 2019)
+## Creating a Full Clone of DC01 (Windows Server GUI 2019)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/e3dc8aa4-5c73-4dcd-b318-083532f238a2)
+To create a linked clone, simply skip the steps where you create a new VM and deleting the linked clone.
 
-## Creating a Linked Clone of 480-fw (pFsense)
+## Creating a Full Clone of 480-fw (pFsense)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/76327a1c-7f85-4fb8-ad0e-eb9c21d77cc6)
 
 # Milestone 4.3
