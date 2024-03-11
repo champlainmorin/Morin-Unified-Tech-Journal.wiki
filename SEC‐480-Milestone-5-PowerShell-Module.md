@@ -1,1 +1,5 @@
-test
+# Commands Used (Bolded Indicates PS Command)
+* `sudo apt install './code...'` to install VSCode from a the .deb file downloaded from Microsoft.
+* **`New-ModuleManifest -path .\480-utils.psd1 -Author 'Morin' -CompanyName 'Morin' -Description 'vSphere automation module'`** for creating a new module manifest for our new PowerShell module.
+*
+*
