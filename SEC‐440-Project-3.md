@@ -42,5 +42,9 @@ On ha1 and ha2, open the following file in `nano`:
 Then append the following to it:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/fad20502-fbce-4ecb-85ae-e524afa21cb5)
 
+And run this on both:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/6ef25dbd-c0e6-478b-b0c5-1f0ec9b97295)
+
+
 
 
