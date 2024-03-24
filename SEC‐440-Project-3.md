@@ -3,7 +3,7 @@
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/1dbfb322-840d-4c1a-b2cf-587585143422)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/e5fc49cb-05c0-4a32-88b1-95996744ec10)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/f6046550-9b5b-4431-b49b-6c521767fc5c)
-![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/4144bf14-2d0d-4f6f-b48a-00245500b9d6)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/83292618-e938-479f-ae42-23f94b10ad0f)
 
 # u2 Setup
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/f3e27829-04b5-4941-ba4e-836dfcf453e4)
