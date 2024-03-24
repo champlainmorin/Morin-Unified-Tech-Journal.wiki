@@ -24,3 +24,8 @@ The `galera_new_cluster` command is really important here, don't forget to run i
 # u1 Master Installation of MariaDB
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/4f96063c-7d98-4815-896d-855d34c509db)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/284cb205-70d3-4982-ba61-b6305195922f)
+
+## Creating an Admin User
+
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/90062d04-12c2-4f37-a039-171dc76a2f6a)
+
