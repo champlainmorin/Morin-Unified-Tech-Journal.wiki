@@ -6,6 +6,7 @@
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/83292618-e938-479f-ae42-23f94b10ad0f)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/97a315b9-a92c-4ef0-b2d5-4962c5da83eb)
 
+The `galera_new_cluster` command is really important here, don't forget to run it before trying to start mariadb for the first time.
 
 # u2 Setup
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/f3e27829-04b5-4941-ba4e-836dfcf453e4)
