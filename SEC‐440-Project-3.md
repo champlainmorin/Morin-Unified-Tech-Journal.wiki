@@ -10,3 +10,7 @@
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/5da01a46-6edf-44e3-8ac0-6aafc2020dc1)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/fd4035a9-a9d4-490b-9082-c67090556af9)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/b34ad4da-c602-40a0-b347-60fafc874a0a)
+
+# u3 Setup
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/3ef81ed3-7424-4fa5-86e6-e3b11740f34c)
+
