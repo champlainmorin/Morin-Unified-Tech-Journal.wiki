@@ -3,6 +3,7 @@ SEC-440 Pages:
 * [web01 Setup](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-zach%E2%80%90web01-Setup)
 * [Project 1 Reflection](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-Project-1-Reflection)
 * [Project 2](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-Project-2-Plan)
+* [Project 3](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-Project-3)
 
 SEC-480 (ETH-Hack2) Pages:
 * [File Inclusion Vulnerabilities](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-480-File-Inclusion-Vulnerabilities)
