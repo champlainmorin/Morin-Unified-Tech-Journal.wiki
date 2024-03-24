@@ -16,4 +16,5 @@
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/01f8f9cd-3df3-4d2e-a366-bde19f87ca12)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/29170ed5-f06f-42ec-ac0e-92dea2ffb72b)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/29cb68e1-ec73-4163-ac2f-d1903bde8c3c)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/a3fc81d0-7ea0-418f-bd25-6c93b379cbb1)
 
