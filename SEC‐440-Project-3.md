@@ -37,7 +37,7 @@ Now go back to u2 and u3 to turn on mariadb and you should be able to see that t
 
 # Load Balancing Galera Cluster
 On ha1 and ha2, open the following file in `nano`:
-![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/a6559c5d-2b36-4033-a355-8b01a27b7016)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/bb8cc52a-ad2f-42c3-973b-984b93060564)
 
 Then append the following to it:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/fad20502-fbce-4ecb-85ae-e524afa21cb5)
