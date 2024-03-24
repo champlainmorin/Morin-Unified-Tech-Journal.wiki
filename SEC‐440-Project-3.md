@@ -30,4 +30,12 @@ The `galera_new_cluster` command is really important here, don't forget to run i
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/90062d04-12c2-4f37-a039-171dc76a2f6a)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/ee91b9bc-cb7a-4fe3-8fa0-a39359472aa2)
 
+Now go back to u2 and u3 to turn on mariadb and you should be able to see that the user that was created was replicated to these servers through the commands below:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/82917016-2869-4e7c-b329-062234de31c8)
+
+
+
+# Load Balancing Galera Cluster
+
+
 
