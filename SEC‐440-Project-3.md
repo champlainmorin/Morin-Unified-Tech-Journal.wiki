@@ -22,3 +22,4 @@
 
 # u1 Master Installation of MariaDB
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/4f96063c-7d98-4815-896d-855d34c509db)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/284cb205-70d3-4982-ba61-b6305195922f)
