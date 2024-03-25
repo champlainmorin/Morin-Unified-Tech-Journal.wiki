@@ -60,4 +60,9 @@ Then create the following file on both web servers:
 Basic setup of my database:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/22d91d35-a74e-407e-bb9c-254ae6206866)
 
+# Setting Up Wordpress
+Create a wpdb database on u1:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/db0af534-3a85-4c84-a542-9f4b3d57e952)
+
+
 
