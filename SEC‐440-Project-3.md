@@ -49,5 +49,8 @@ You can then see that the ha servers are listening on port 3306:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/5a380dbb-dff6-4a43-9596-58446037afd2)
 
 # Creating a Tiered Web Application
+Run the following commands on both web servers:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/1573c6a3-e2b7-4985-b251-02e74ee0ab3b)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/d88e2687-0cb1-4baa-85a9-a883a8633b1d)
+
 
