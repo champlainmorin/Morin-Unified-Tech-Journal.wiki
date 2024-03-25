@@ -45,6 +45,6 @@ Then append the following to it:
 And run this on both:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/6ef25dbd-c0e6-478b-b0c5-1f0ec9b97295)
 
-
-
+You can then see that the ha servers are listening on port 3306:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/5a380dbb-dff6-4a43-9596-58446037afd2)
 
