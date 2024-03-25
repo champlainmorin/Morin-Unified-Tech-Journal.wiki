@@ -52,5 +52,6 @@ You can then see that the ha servers are listening on port 3306:
 Run the following commands on both web servers:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/1573c6a3-e2b7-4985-b251-02e74ee0ab3b)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/d88e2687-0cb1-4baa-85a9-a883a8633b1d)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/a0789bbb-49d4-4f46-bd1a-008981e549d0)
 
 
