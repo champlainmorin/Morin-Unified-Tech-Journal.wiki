@@ -74,6 +74,10 @@ Then rename the config file:
 And then configure that file to look like the following:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/7ab4b4ff-3a8f-4c08-812c-95a0dc897751)
 
+Don't forget to install this on the web servers:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/255a7368-2719-4ace-9ae7-289b333f204e)
+
+
 Setting a new NAT source rule on routers for traffic from LAN to OPT:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/4d1b115b-7469-4759-ae92-2fc8c8c9e005)
 
