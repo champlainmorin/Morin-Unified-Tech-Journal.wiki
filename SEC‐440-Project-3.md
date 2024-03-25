@@ -64,5 +64,15 @@ Basic setup of my database:
 Create a wpdb database on u1:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/db0af534-3a85-4c84-a542-9f4b3d57e952)
 
+On web01 and web02 run the following:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/0d581962-d2bb-42fe-813a-578eb3fe60dd)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/f1c37802-de12-4392-8000-d2bbc90ebcfa)
+
+Then rename the config file:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/5d28f65e-99c9-439b-9f6f-2900199138fe)
+
+And then configure that file to look like the following:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/7ab4b4ff-3a8f-4c08-812c-95a0dc897751)
+
 
 
