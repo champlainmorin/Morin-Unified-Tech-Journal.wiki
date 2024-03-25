@@ -76,11 +76,11 @@ And then configure that file to look like the following:
 
 Don't forget to install this on the web servers:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/255a7368-2719-4ace-9ae7-289b333f204e)
-
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/0ab3af72-4b89-459b-9e00-529451edae70)
 
 Setting a new NAT source rule on routers for traffic from LAN to OPT:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/4d1b115b-7469-4759-ae92-2fc8c8c9e005)
-![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/0ab3af72-4b89-459b-9e00-529451edae70)
+
 
 
 
