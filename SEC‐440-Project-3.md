@@ -54,4 +54,7 @@ Run the following commands on both web servers:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/d88e2687-0cb1-4baa-85a9-a883a8633b1d)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/a0789bbb-49d4-4f46-bd1a-008981e549d0)
 
+Then create the following file on both web servers:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/60f4c0d1-6d4e-4ba0-86e0-864bc5b5631d)
+
 
