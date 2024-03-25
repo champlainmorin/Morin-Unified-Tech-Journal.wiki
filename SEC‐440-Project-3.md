@@ -74,5 +74,10 @@ Then rename the config file:
 And then configure that file to look like the following:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/7ab4b4ff-3a8f-4c08-812c-95a0dc897751)
 
+# Troubleshooting
+### Wordpress
+I needed to install php 7, and I did so by running the following commands:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/c12d0961-0c51-4e91-ace6-808ed083caa8)
+
 
 
