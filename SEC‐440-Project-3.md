@@ -78,6 +78,10 @@ Don't forget to install this on the web servers:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/255a7368-2719-4ace-9ae7-289b333f204e)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/0ab3af72-4b89-459b-9e00-529451edae70)
 
+Then edit this config file to put in the proper bind address on web servers:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/1f864108-89fd-4b5d-a83c-13cc948fc8bd)
+
+
 Setting a new NAT source rule on routers for traffic from LAN to OPT:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/4d1b115b-7469-4759-ae92-2fc8c8c9e005)
 
