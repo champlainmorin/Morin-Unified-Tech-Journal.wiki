@@ -57,4 +57,7 @@ Run the following commands on both web servers:
 Then create the following file on both web servers:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/60f4c0d1-6d4e-4ba0-86e0-864bc5b5631d)
 
+Basic setup of my database:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/22d91d35-a74e-407e-bb9c-254ae6206866)
+
 
