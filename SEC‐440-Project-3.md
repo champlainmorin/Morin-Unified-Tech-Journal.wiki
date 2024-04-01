@@ -1,3 +1,6 @@
+# Overview
+This project involves setting up three MySQL servers running MariaDB, clustering them into a single Galera cluster, load-balancing that cluster, and then utilizing that load-balanced cluster in a tiered web-application. In this case, I used Wordpress as my tiered web-application and HAProxy as my load-balancing solution. 
+
 # u1 Setup
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/56a62c9f-be52-4702-b0df-c0d769de4326)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/1dbfb322-840d-4c1a-b2cf-587585143422)
