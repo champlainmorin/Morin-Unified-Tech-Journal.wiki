@@ -97,5 +97,6 @@ I needed to install php 7, and I did so by running the following commands:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/2689596a-aa5f-4653-8221-28e29d7daf8f)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/67590ee6-be5f-4513-966a-923eafd02a19)
 
-
+# Helpful Resources
+https://stackoverflow.com/questions/535534/wordpress-host-ip-changed
 
