@@ -83,8 +83,9 @@ Then edit this config file to put in the proper bind address on web servers:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/1f864108-89fd-4b5d-a83c-13cc948fc8bd)
 
 
-Setting a new NAT source rule on routers for traffic from LAN to OPT:
-![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/4d1b115b-7469-4759-ae92-2fc8c8c9e005)
+Then, after installing Wordpress by navigating to the IP/wordpress in a browser, make sure to update this setting to be the external facing IP address so redirects happen correctly:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/aff26c1e-3bce-4983-92b9-c65a750919db)
+
 
 
 
