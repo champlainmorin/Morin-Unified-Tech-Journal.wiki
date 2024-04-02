@@ -4,6 +4,7 @@ SEC-440 Pages:
 * [Project 1 Reflection](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-Project-1-Reflection)
 * [Project 2](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-Project-2-Plan)
 * [Project 3](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-Project-3)
+* [AWS Prepwork](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-AWS-Prep-Assignment)
 
 SEC-480 (ETH-Hack2) Pages:
 * [File Inclusion Vulnerabilities](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-480-File-Inclusion-Vulnerabilities)
