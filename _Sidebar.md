@@ -1,5 +1,5 @@
 <details>
-SEC-300 Pages:
+<summary>SEC-300 Pages:</summary>
 * [Week 1 Notes](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90300-Week-One-Notes)
 * [Week 2 Notes](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90300-Week-Two-Notes)
 </details>
