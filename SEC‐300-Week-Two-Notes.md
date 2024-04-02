@@ -4,7 +4,7 @@ The FCC regulates radio frequencies, as does the NTIA, IEEE (Institute of Electr
 
 The FCC regulates interstate and international communications by radio, tv, wire, sat, and cable in all 50 states, the DC area and US territories. The FCC is the primary government organization responsible for what radio frequencies are used by what in the US. 
 
-CBRS: Ised for short-distance comms. Citizens band radio service.
+CBRS: Used for short-distance comms. Citizens band radio service.
 FRS: Family radio service, most commonly used in walkie-talkies. Works better in urban environments. 462 to 467MHz range.
 MURS: Multi-Use Radio Service, used for walkie-talkies, and works better in rural applications. 151 to 154MHz range.
 
