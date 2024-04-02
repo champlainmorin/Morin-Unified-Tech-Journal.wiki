@@ -63,6 +63,11 @@ This then opens a window with your password for the admin account.
 With that username and password, then also find the public DNS name of the instance in the instance options. After that, you have everything you need to RDP into the new instance, like so:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/b54062be-b54c-4cbc-abfa-def04b9da5ae)
 
+# Step 7: Terminating an Instance
+Terminating an instance effectively deletes the instance permanently. This can be done like so:
+![image](https://github.com/champ
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/73167d3a-1999-4658-86ac-701df34a2778)
+lainmorin/Morin-Unified-Tech-Journal/assets/71420491/5170d8db-89da-48ff-a720-ac5fba8b8911)
 
 
 
