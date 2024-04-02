@@ -12,3 +12,10 @@ Test
 # Step 2: Security Group Creation
 Return to the EC2 Dashboard.
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/546ed08b-cdd6-45f9-8e19-71f38b8b450e)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/8e6ea03b-26b8-4eca-b324-7bcb625c520a)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/9c704f17-74cc-4d14-8864-a9f03ae9b031)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/928e8ddd-5fda-4eb1-966b-e6c1850af784)
+
+# Step 3: Launching an Instance
+Return to the EC2 Dashboard.
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/55cad0bf-eb89-4728-9f2a-a9425e31c6ff)
