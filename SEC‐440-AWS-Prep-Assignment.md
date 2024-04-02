@@ -34,3 +34,7 @@ Return to the EC2 Dashboard.
 
 Submission:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/27779dc5-3951-4e9a-a70a-fe4b24f997ce)
+
+# Step 4: Connecting to Instance from xubuntu-lan
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/a4088686-c716-42c9-b270-d339fbaedd0c)
+
