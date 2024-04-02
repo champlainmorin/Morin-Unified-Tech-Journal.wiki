@@ -1,4 +1,5 @@
-Test
+# Overview
+This project involves getting acquainted with Amazon Web Services, by creating security groups (like firewalls) and virtual machines on their platform.
 
 # Dashboard 
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/c34166d9-e3bf-4c6b-8349-b18d305c172f)
