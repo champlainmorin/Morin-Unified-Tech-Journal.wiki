@@ -2,6 +2,9 @@ Test
 
 # Dashboard 
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/c34166d9-e3bf-4c6b-8349-b18d305c172f)
+EC2 Dashboard:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/696dec9c-3287-4101-a309-43acc6dda564)
+
 
 # Step 1: Creating a Key Pair
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/3ba32545-8381-46a4-af15-f308d1fd3368)
