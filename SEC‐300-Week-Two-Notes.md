@@ -20,7 +20,7 @@ The NTIA is the National Telecommunications and Information Administration is fo
 Pushes for global Wi-Fi adoption.
 
 ## WEP vs WPA vs WPA2 and 3
-WEP released in 1999 > very bad.
+WEP released in 1999 > very bad. (Never use)
 WPA released in 2003 > 128-bit key encryption
 WPA2 released in 2004 > vulnerable handshake
 WPA3 released in 2018 > 
