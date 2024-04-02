@@ -25,3 +25,9 @@ Submission:
 # Step 3: Launching an Instance
 Return to the EC2 Dashboard.
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/55cad0bf-eb89-4728-9f2a-a9425e31c6ff)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/47f11406-fe4c-4626-997a-6c3ca51a8c7a)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/7bcb67ec-cfdf-4e49-9f96-14b336a15776)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/12517c00-8d6b-4ebd-bb07-6159cd2c157a)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/3a1b7a7e-25ef-4b10-bda5-4ef9b0c2a5f9)
+
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/49431a5b-5a9e-496e-b334-e0f8d0bd57e2)
