@@ -24,3 +24,8 @@ Pushes for global Wi-Fi adoption.
 * WPA released in 2003 > 128-bit key encryption
 * WPA2 released in 2004 > vulnerable handshake
 * WPA3 released in 2018 > 
+
+# Homework
+* Quiz 2.1
+* Discussion Post on Illegal RF Use Case Study
+* Lab 2.1 WiGLE 
