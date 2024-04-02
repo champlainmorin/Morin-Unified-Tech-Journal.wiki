@@ -68,4 +68,6 @@ Terminating an instance effectively deletes the instance permanently. This can b
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/5170d8db-89da-48ff-a720-ac5fba8b8911)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/73167d3a-1999-4658-86ac-701df34a2778)
 
+Submission:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/5c0104ed-c3d6-40b0-aeb1-2520a8cddc02)
 
