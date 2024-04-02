@@ -65,9 +65,7 @@ With that username and password, then also find the public DNS name of the insta
 
 # Step 7: Terminating an Instance
 Terminating an instance effectively deletes the instance permanently. This can be done like so:
-![image](https://github.com/champ
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/5170d8db-89da-48ff-a720-ac5fba8b8911)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/73167d3a-1999-4658-86ac-701df34a2778)
-lainmorin/Morin-Unified-Tech-Journal/assets/71420491/5170d8db-89da-48ff-a720-ac5fba8b8911)
-
 
 
