@@ -57,7 +57,9 @@ Return to the EC2 Dashboard and launch another instance:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/9d9c8c56-8389-4f46-81c5-fd4edb72e1b7)
 Launch this instance. Then get the Windows password by doing the following:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/04a5b56d-d3a0-4957-afcd-d48f6482aeff)
-
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/0861e16e-5d07-497e-a928-167053a98f07)
+This then opens a window with your password for the admin account.
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/6abb0968-12f0-4a48-801f-bc3fa18b4953)
 
 
 
