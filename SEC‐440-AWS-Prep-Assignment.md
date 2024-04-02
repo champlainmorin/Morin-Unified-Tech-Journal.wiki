@@ -31,3 +31,6 @@ Return to the EC2 Dashboard.
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/3a1b7a7e-25ef-4b10-bda5-4ef9b0c2a5f9)
 
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/49431a5b-5a9e-496e-b334-e0f8d0bd57e2)
+
+Submission:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/27779dc5-3951-4e9a-a70a-fe4b24f997ce)
