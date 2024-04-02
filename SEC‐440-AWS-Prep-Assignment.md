@@ -38,3 +38,7 @@ Submission:
 # Step 4: Connecting to Instance from xubuntu-lan
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/a4088686-c716-42c9-b270-d339fbaedd0c)
 
+# Step 5: Setting Up Web Server on Instance
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/b37f57e7-870d-4586-9e86-fc96cfaf2edf)
+
+
