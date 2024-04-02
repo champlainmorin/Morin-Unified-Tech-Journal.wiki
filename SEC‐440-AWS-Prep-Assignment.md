@@ -39,6 +39,7 @@ Submission:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/27779dc5-3951-4e9a-a70a-fe4b24f997ce)
 
 # Step 4: Connecting to Instance from xubuntu-lan
+Submission:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/a4088686-c716-42c9-b270-d339fbaedd0c)
 
 # Step 5: Setting Up Web Server on Instance
@@ -64,6 +65,8 @@ Launch this instance. Then get the Windows password by doing the following:
 This then opens a window with your password for the admin account.
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/6abb0968-12f0-4a48-801f-bc3fa18b4953)
 With that username and password, then also find the public DNS name of the instance in the instance options. After that, you have everything you need to RDP into the new instance, like so:
+
+Submission:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/b54062be-b54c-4cbc-abfa-def04b9da5ae)
 
 # Step 7: Terminating an Instance
