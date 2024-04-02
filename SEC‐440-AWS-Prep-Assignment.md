@@ -40,5 +40,12 @@ Submission:
 
 # Step 5: Setting Up Web Server on Instance
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/b37f57e7-870d-4586-9e86-fc96cfaf2edf)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/97d31b4f-4a98-4e92-a353-5fa5f07689ef)
+Return to EC2 Dashboard.
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/ca5bf3a5-f336-4067-8ee9-fc4f0de894c4)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/7004c1c2-33eb-4f26-aaa4-45528a7ce684)
+
+Submission:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/549acc59-2828-4bb8-9f00-d0840a3cb247)
 
 
