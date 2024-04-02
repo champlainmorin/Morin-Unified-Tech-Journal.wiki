@@ -48,4 +48,16 @@ Return to EC2 Dashboard.
 Submission:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/549acc59-2828-4bb8-9f00-d0840a3cb247)
 
+# Step 6: Windows Server Instance Creation
+Create a new security group:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/18d0d948-e2a6-4191-b496-0eb11c99eb7f)
+Return to the EC2 Dashboard and launch another instance:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/0eab3780-b7d6-49a7-9de6-f57a393b67b3)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/69888a36-9bdd-4042-be80-f8ea752d1bc9)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/9d9c8c56-8389-4f46-81c5-fd4edb72e1b7)
+Launch this instance. Then get the Windows password by doing the following:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/04a5b56d-d3a0-4957-afcd-d48f6482aeff)
+
+
+
 
