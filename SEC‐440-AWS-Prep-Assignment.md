@@ -10,4 +10,5 @@ Test
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/ce3d80ed-e553-4ce0-a473-27dd1fd1e578)
 
 # Step 2: Security Group Creation
-Return to the Dashboard.
+Return to the EC2 Dashboard.
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/546ed08b-cdd6-45f9-8e19-71f38b8b450e)
