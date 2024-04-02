@@ -1,11 +1,13 @@
 <details>
-<summary>SEC-300 Pages:</summary>
+<summary>SEC-300 Pages</summary>
 
 * [Week 1 Notes](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90300-Week-One-Notes)
 * [Week 2 Notes](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90300-Week-Two-Notes)
 </details>
 
-SEC-440 Pages:
+<details>
+<summary>SEC-440 Pages</summary>
+
 * [vyos01 Setup](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-zach%E2%80%90vyos01-Setup)
 * [web01 Setup](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-zach%E2%80%90web01-Setup)
 * [Project 1 Reflection](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-Project-1-Reflection)
@@ -13,6 +15,7 @@ SEC-440 Pages:
 * [Project 3](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-Project-3)
 * [AWS Prepwork](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-AWS-Prep-Assignment)
 * [Wireguard Lab](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-AWS-Wireguard-Lab)
+</details>
 
 SEC-480 (ETH-Hack2) Pages:
 * [File Inclusion Vulnerabilities](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-480-File-Inclusion-Vulnerabilities)
