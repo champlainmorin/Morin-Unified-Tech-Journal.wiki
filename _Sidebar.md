@@ -17,14 +17,20 @@
 * [Wireguard Lab](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-AWS-Wireguard-Lab)
 </details>
 
-SEC-480 (ETH-Hack2) Pages:
+<details>
+<summary>SEC-480 (ETH-Hack2) Pages</summary>
+
 * [File Inclusion Vulnerabilities](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-480-File-Inclusion-Vulnerabilities)
 * [Command Injection](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-480-Command-Injection)
 * [Single Port Tunneling](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC-480-Single-Port-Tunneling)
+</details>
 
-SEC-480 (DevOps) Pages:
+<details>
+<summary>SEC-480 (DevOps) Pages</summary>
+
 * [Setting Up the Environment](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90480-Setting-Up-the-Environment)
 * [Active Directory Setup](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90480-Active-Directory-Milestone-2)
 * [vCenter Setup](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90480-vCenter-Setup-Milestone-3)
 * [vCenter AD Integration](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90480-Milestone-4-vCenter-AD-Integration)
 * [PowerShell Module Creation](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90480-Milestone-5-PowerShell-Module)
+</details>
