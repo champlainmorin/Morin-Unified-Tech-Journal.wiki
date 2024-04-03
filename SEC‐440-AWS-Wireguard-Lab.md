@@ -10,6 +10,9 @@ Then launch the instance. Then, in the Instances tab, click on the new instance 
 
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/c6f75d23-2cdd-4d17-a53f-aba8e4732e09)
 
+# Step 2: Installing and Configuring Wireguard 
+Run `sudo apt update` on both xubuntu-lan and the AWS Ubuntu machine. Then install Wireguard on both:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/4acf6d04-cdc8-4421-b006-e6b9a50487aa)
 
 
 
