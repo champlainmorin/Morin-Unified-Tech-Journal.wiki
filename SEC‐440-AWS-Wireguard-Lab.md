@@ -20,7 +20,7 @@ Then create a key pair on both the AWS and local computers like so:
 Then create a `wire.conf` file in the current `/etc/wireguard/` directory and insert the following into them:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/31ab2c56-89b6-491b-9490-e709ea846630)
 
-Make sure that for the `[Peer]` section, you put the public key of the opposite server (the local machine's public IP when editing the config of the AWS machine). Also, in the `[Interface]` section, use the private key that was created on that computer.
+Make sure that for the `[Peer]` section, you put the public key of the opposite server (the local machine's public key when editing the config of the AWS machine). Also, in the `[Interface]` section, use the private key that was created on that computer.
 
 
 
