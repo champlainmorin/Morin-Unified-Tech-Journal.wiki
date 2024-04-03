@@ -22,5 +22,7 @@ Then create a `wire.conf` file in the current `/etc/wireguard/` directory and in
 
 Make sure that for the `[Peer]` section, you put the public key of the opposite server (the local machine's public key when editing the config of the AWS machine). Also, in the `[Interface]` section, use the private key that was created on that computer.
 
+Then go back into the Security Groups section of the EC2 Dashboard and update the security group you are using for the Ubuntu peer and add the following two rules:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/f42b9b79-9386-4346-b705-12d53b5ff476)
 
 
