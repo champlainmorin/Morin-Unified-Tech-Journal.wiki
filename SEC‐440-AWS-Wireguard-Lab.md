@@ -14,5 +14,9 @@ Then launch the instance. Then, in the Instances tab, click on the new instance 
 Run `sudo apt update` on both xubuntu-lan and the AWS Ubuntu machine. Then install Wireguard on both:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/4acf6d04-cdc8-4421-b006-e6b9a50487aa)
 
+Then create a key pair on both the AWS and local computers like so:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/defb0367-b8c8-4874-907c-904d433c0d70)
+
+
 
 
