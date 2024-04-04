@@ -25,4 +25,6 @@ Make sure that for the `[Peer]` section, you put the public key of the opposite 
 Then go back into the Security Groups section of the EC2 Dashboard and update the security group you are using for the Ubuntu peer and add the following two rules:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/f42b9b79-9386-4346-b705-12d53b5ff476)
 
+Then enable Wireguard by running `wg-quick up wg0` on both computers after configuring the wg0.conf file. Then you can run `wg show` to check if everything is working as intended:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/569ad24b-2a15-4ac2-8001-aa08bd9581c5)
 
