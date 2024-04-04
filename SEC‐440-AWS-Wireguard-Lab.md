@@ -43,6 +43,6 @@ I then restarted Apache2 on my AWS computer as root with `systemctl restart apac
 
 # Step 4: AWS Ubuntu Peer to web via xubuntu-lan Forwarding
 I updated both `wg0.conf` files to look like this:
-![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/b5164b5b-ad13-4204-8852-a7c78e27c08c)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/2629d04b-64ca-40b7-8a9c-1d94d00b464e)
 
 
