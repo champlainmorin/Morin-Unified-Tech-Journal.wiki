@@ -48,5 +48,11 @@ I updated both `wg0.conf` files to look like this:
 ### Proof of curl'ing 10.0.6.0/24 from AWS Ubuntu Peer
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/c788730b-c7ca-42d5-bfa2-881547095131)
 
+# Reflection
+
+This was supposed to be a fairly straight-forward and simple lab, but I had made a few mistakes:
+* Make sure to always have the right IP addresses, especially when things change like if the lab runs out of time and you have to restart. The IP of the instance will change.
+* Make sure the keys are in the right places, and not messed up anywhere. You have to make sure all four keys are assigned to the right locations, and don't mix up private and public keys.
+* Don't confuse endpoints and allowed IPs like I did, and don't forget that endpoints want ports whilst allowed IPs want subnets.
 
 
