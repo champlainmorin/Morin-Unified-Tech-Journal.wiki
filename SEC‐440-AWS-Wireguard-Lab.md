@@ -28,3 +28,5 @@ Then go back into the Security Groups section of the EC2 Dashboard and update th
 Then enable Wireguard by running `wg-quick up wg0` on both computers after configuring the wg0.conf file. Then you can run `wg show` to check if everything is working as intended:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/569ad24b-2a15-4ac2-8001-aa08bd9581c5)
 
+### Proof of SSH from AWS to xubuntu-lan
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/94e76054-35db-42a3-9730-7a85a703587b)
