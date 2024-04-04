@@ -30,3 +30,8 @@ Then enable Wireguard by running `wg-quick up wg0` on both computers after confi
 
 ### Proof of SSH from AWS to xubuntu-lan
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/94e76054-35db-42a3-9730-7a85a703587b)
+
+# Step 3: Configuring Apache on AWS Ubuntu Peer
+Firstly, I ran as root `apt install apache2 -y` in order to install Apache on my AWS computer. Then I created an `index.html` file that looked like this:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/9d9b4a57-0da3-4528-964c-2a545756bc1c)
+
