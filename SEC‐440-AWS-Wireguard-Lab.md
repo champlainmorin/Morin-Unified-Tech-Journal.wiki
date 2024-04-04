@@ -37,3 +37,8 @@ Firstly, I ran as root `apt install apache2 -y` in order to install Apache on my
 
 I then edited the `/etc/apache2/ports.conf` file to change the port the AWS computer listens for traffic from 80 to 8080.
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/e7f9b848-b4a5-4530-a894-5f16b6c57a50)
+
+I then restarted Apache2 on my AWS computer as root with `systemctl restart apache2` and then curl'd the webpage from my xubuntu-lan machine and got the following output:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/15f8cdc6-a893-4f9b-94c2-f63a18caaf37)
+
+
