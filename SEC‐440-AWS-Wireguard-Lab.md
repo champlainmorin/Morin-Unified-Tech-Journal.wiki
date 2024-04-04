@@ -41,4 +41,8 @@ I then edited the `/etc/apache2/ports.conf` file to change the port the AWS comp
 I then restarted Apache2 on my AWS computer as root with `systemctl restart apache2` and then curl'd the webpage from my xubuntu-lan machine and got the following output:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/15f8cdc6-a893-4f9b-94c2-f63a18caaf37)
 
+# Step 4: AWS Ubuntu Peer to web via xubuntu-lan Forwarding
+I updated both `wg0.conf` files to look like this:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/b5164b5b-ad13-4204-8852-a7c78e27c08c)
+
 
