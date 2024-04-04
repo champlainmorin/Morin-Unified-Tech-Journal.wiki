@@ -35,3 +35,5 @@ Then enable Wireguard by running `wg-quick up wg0` on both computers after confi
 Firstly, I ran as root `apt install apache2 -y` in order to install Apache on my AWS computer. Then I created an `index.html` file that looked like this:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/9d9b4a57-0da3-4528-964c-2a545756bc1c)
 
+I then edited the `/etc/apache2/ports.conf` file to change the port the AWS computer listens for traffic from 80 to 8080.
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/e7f9b848-b4a5-4530-a894-5f16b6c57a50)
