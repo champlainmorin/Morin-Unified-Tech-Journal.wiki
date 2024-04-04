@@ -1,4 +1,6 @@
-Test
+# Overview
+
+This lab involves setting up a Wireguard VPN between our local xubuntu-lan computer and a new AWS Ubuntu Peer instance. 
 
 # Step 1: Create an AWS Ubuntu Peer
 Create an instance with the following settings:
