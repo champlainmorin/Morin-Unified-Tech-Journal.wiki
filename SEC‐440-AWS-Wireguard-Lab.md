@@ -18,7 +18,7 @@ Then create a key pair on both the AWS and local computers like so:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/defb0367-b8c8-4874-907c-904d433c0d70)
 
 Then create a `wg1.conf` file in the current `/etc/wireguard/` directory and insert the following into them:
-![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/93651aca-7ac3-42a2-89a9-def3ebb0fc12)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/6b5ac9db-e330-466e-8b7f-4d9d39b9b21e)
 
 Make sure that for the `[Peer]` section, you put the public key of the opposite server (the local machine's public key when editing the config of the AWS machine). Also, in the `[Interface]` section, use the private key that was created on that computer.
 
