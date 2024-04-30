@@ -8,3 +8,10 @@
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/16e2db97-394a-4201-a30a-2279ddee3061)
 Log into the new machine as root, and run the following:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/448b1ee5-100b-49e4-9846-dffbeab6fe1b)
+Then logout and log into the user account:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/61c6c026-8d97-4f1e-9fdc-b097c6d8a7cb)
+In the above, I also downloaded wget and a sysprepping script, which will then be run by doing the following:
+
+`sudo su`
+
+`/bin/bash rhel-sealer.sh`
