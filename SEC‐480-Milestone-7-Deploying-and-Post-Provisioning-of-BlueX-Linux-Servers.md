@@ -28,3 +28,4 @@ We also need a new static rule, which can be got to by clicking on "Static Route
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/694e8e83-681f-4b82-81f5-a0986624f105)
 
 
+
