@@ -21,6 +21,10 @@ Then I took a snapshot of the machine after it turned off:
 
 # Setting up PfSense Rules
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/22745a1a-46dd-4dc9-8142-f4f3a14ff085)
-We must create a new static rule for getting to the BLUEX network, like so:
+We must create a new gateway for getting to the BLUEX network, like so:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/078ea19a-d66f-4f7e-aa4b-2049bf365284)
+We also need a new static rule, which can be got to by clicking on "Static Routes":
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/1d87bb0b-ff5d-4f27-aa08-31fac034f3f4)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/694e8e83-681f-4b82-81f5-a0986624f105)
+
 
