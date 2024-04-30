@@ -6,3 +6,4 @@ I wrote some new functions in my PS1 module:
 Found some help on how to do this from [here](https://communities.vmware.com/t5/VMware-PowerCLI-Discussions/How-do-i-get-MAC-address-and-IP-in-a-format-i-can-use-in-a/td-p/1300060).
 
 And here is the demo of it working in action:
+[Link to video](https://drive.google.com/file/d/1eA5_Qvix0zM5t2fc4lkkLddHQNNsJNqB/view?usp=sharing)
