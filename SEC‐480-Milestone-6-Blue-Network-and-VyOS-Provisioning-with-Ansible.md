@@ -10,3 +10,6 @@ And here is the demo of it working in action:
 
 ## Deliverable 2
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/ef32718e-ea41-4815-bc2c-c6aa271c0be4)
+
+## Deliverable 3
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/c105796f-defa-46cc-9dc0-0ff92a269119)
