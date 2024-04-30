@@ -34,4 +34,5 @@
 * [vCenter AD Integration](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90480-Milestone-4-vCenter-AD-Integration)
 * [PowerShell Module Creation](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90480-Milestone-5-PowerShell-Module)
 * [BlueX and Ansible](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90480-Milestone-6-Blue-Network-and-VyOS-Provisioning-with-Ansible)
+* [Post Provisioning BlueX Servers](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90480-Milestone-7-Deploying-and-Post-Provisioning-of-BlueX-Linux-Servers)
 </details>
