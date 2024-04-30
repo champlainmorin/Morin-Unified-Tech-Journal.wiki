@@ -15,3 +15,6 @@ In the above, I also downloaded wget and a sysprepping script, which will then b
 `sudo su`
 
 `/bin/bash rhel-sealer.sh`
+
+Then I took a snapshot of the machine after it turned off:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/bf0d9efa-9b89-4190-9b10-df308381c54c)
