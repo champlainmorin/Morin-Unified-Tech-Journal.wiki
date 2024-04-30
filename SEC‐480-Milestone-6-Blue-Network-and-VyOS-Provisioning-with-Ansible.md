@@ -21,3 +21,6 @@ And here is the demo of it working in action:
 # Installing Ansible
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/908c643c-7c5f-4237-81b6-e68a1fc0812b)
 
+# Configuring DHCP on VyOS
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/ee8404ea-f02b-4af3-b75c-6e03958a6fa5)
+
