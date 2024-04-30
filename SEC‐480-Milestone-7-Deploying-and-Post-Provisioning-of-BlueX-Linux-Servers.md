@@ -6,3 +6,5 @@
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/980ede72-28e6-44e1-9354-63254dc96a37)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/d1281d38-96f5-41df-b31c-8568fb4b21a2)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/16e2db97-394a-4201-a30a-2279ddee3061)
+Log into the new machine as root, and run the following:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/448b1ee5-100b-49e4-9846-dffbeab6fe1b)
