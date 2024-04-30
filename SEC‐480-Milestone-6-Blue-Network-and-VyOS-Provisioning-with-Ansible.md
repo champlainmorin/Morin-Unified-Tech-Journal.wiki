@@ -34,3 +34,5 @@ And here is the demo of it working in action:
 # Deliverable 6
 [Here is the video for deliverable 6!](https://drive.google.com/file/d/1P1OO2xDjvI_88zsNb5qOMsUMWQE2zIEa/view?usp=sharing)
 
+# Deliverable 7
+[Here is the video for deliverable 7!](https://drive.google.com/file/d/1Spt-00QUmfeF98cuJEizyuokGJxVUZX8/view?usp=sharing)
