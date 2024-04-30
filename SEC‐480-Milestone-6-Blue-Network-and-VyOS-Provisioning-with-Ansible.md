@@ -17,3 +17,7 @@ And here is the demo of it working in action:
 ## Deliverable 4
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/2afb598f-7737-4671-a2d1-4944e8e86099)
 [Video proof here!](https://drive.google.com/file/d/1n-_uYMYO3TYv01PJDS1mYjKgb00-LSoR/view?usp=sharing)
+
+# Installing Ansible
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/908c643c-7c5f-4237-81b6-e68a1fc0812b)
+
