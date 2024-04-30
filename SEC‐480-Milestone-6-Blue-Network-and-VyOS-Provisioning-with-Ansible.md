@@ -7,3 +7,6 @@ Found some help on how to do this from [here](https://communities.vmware.com/t5/
 
 And here is the demo of it working in action:
 [Link to video](https://drive.google.com/file/d/1eA5_Qvix0zM5t2fc4lkkLddHQNNsJNqB/view?usp=sharing)
+
+## Deliverable 2
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/ef32718e-ea41-4815-bc2c-c6aa271c0be4)
