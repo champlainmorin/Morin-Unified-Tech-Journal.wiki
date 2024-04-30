@@ -24,3 +24,7 @@ And here is the demo of it working in action:
 # Configuring DHCP on VyOS
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/ee8404ea-f02b-4af3-b75c-6e03958a6fa5)
 
+# Configuring SSH on VyOS
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/30f35494-bcf1-4276-9cf5-3b14bd090074)
+
+
