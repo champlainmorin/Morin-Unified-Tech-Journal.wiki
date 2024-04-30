@@ -1,0 +1,7 @@
+# Overview 
+
+# Setup
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/1b0a77c4-2713-402f-98db-5f70d4cd7703)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/4410a423-5dfd-4c30-bf51-0863cab8f165)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/980ede72-28e6-44e1-9354-63254dc96a37)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/d1281d38-96f5-41df-b31c-8568fb4b21a2)
