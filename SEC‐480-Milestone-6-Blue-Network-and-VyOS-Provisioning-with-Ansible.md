@@ -30,3 +30,6 @@ And here is the demo of it working in action:
 # Deliverable 5
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/76454b4f-0dea-4759-8734-04d2d7588dfb)
 
+# Deliverable 6
+[Here is the video for deliverable 6!](https://drive.google.com/file/d/1P1OO2xDjvI_88zsNb5qOMsUMWQE2zIEa/view?usp=sharing)
+
