@@ -18,3 +18,6 @@ In the above, I also downloaded wget and a sysprepping script, which will then b
 
 Then I took a snapshot of the machine after it turned off:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/bf0d9efa-9b89-4190-9b10-df308381c54c)
+
+# Setting up PfSense Rules
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/22745a1a-46dd-4dc9-8142-f4f3a14ff085)
