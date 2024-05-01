@@ -27,5 +27,8 @@ We also need a new static rule, which can be got to by clicking on "Static Route
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/1d87bb0b-ff5d-4f27-aa08-31fac034f3f4)
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/694e8e83-681f-4b82-81f5-a0986624f105)
 
+Ansible scripts and more can be found here:
+https://github.com/champlainmorin/Morin-Unified-Tech-Journal/tree/main/SEC-480/ansible
+
 
 
