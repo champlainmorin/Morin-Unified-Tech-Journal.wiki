@@ -35,5 +35,5 @@ Then I ran the following:
 * `tar xvzf 1.5.10.tar.gz`
 * `cd fogproject-1.5.10/bin`
 * `./installfog.sh`
-
+Then just pick the desired options for installation, most are good at their defaults.
 
