@@ -7,4 +7,4 @@ In this milestone, we will be setting up a FOG server on our 10.0.17.0/24 networ
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/6f94a76d-8948-46aa-9e58-24e3cb36f31c)
 Make sure the above hard disk drives are thin-provisioned, so they don't take up any undue space. And make sure to select the Rocky minimal ISO as the CD/DVD drive option.
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/9b80d76c-ba2a-434a-817e-b5221e97e8e1)
-Now it's on to installing Rocky, like above. Make sure to install it onto the 16GB drive.
+Now it's on to installing Rocky, like above. Make sure to install it onto the 16GB drive. I then sysprepped the image with a script that can be found here: https://github.com/champlainmorin/Morin-Unified-Tech-Journal/blob/main/SEC-480/sysprep-scripts/rocky-server.sh 
