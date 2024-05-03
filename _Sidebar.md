@@ -36,4 +36,5 @@
 * [BlueX and Ansible](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90480-Milestone-6-Blue-Network-and-VyOS-Provisioning-with-Ansible)
 * [Post Provisioning BlueX Servers](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90480-Milestone-7-Deploying-and-Post-Provisioning-of-BlueX-Linux-Servers)
 * [Blue AD Setup via Ansible](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90480-Milestone-9-BLUE.LOCAL)
+* [FOG Server Deployment](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90480-Milestone-X-FOG-Server-Deployment)
 </details>
