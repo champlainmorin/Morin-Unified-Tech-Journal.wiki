@@ -16,6 +16,7 @@
 * [AWS Prepwork](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-AWS-Prep-Assignment)
 * [Wireguard Lab](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-AWS-Wireguard-Lab)
 * [Federated Identity](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-Federated-Identity-Lab)
+* [Windows Admin Center](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-Windows-Admin-Center)
 </details>
 
 <details>
