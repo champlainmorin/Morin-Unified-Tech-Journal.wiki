@@ -41,3 +41,8 @@ Then just pick the desired options for installation, most are good at their defa
 ## Configuring AD
 Just make sure to set DHCP settings 66 and 67 to the following:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/54144fd9-8dd4-40c9-a130-62351e1733d5)
+
+## FOG Website
+The fog site can be accessed by going to `fog.morin.local/fog/management/`. Then, with the computer you want to capture, PXE network boot via the boot menu. Then you should be prompted with FOG, and choose the option to register the host. Then after that is done, you should be able to see the new host in the hosts menu of the website:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/5036629b-f830-4a5c-9b70-e4234561ca7e)
+
