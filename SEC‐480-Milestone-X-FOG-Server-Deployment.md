@@ -14,3 +14,6 @@ Now we can make a snapshot of this sysprepped image like so:
 Now it is possible to create a linked clone of this snapshot (I named my new VM FOGserver), like so:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/21b26710-7bdb-43d2-b3e5-2452dbcde9d0)
 
+## Configuring FOGserver
+* `hostnamectl set-hostname FOGserver` To set the hostname.
+
