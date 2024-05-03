@@ -24,5 +24,9 @@ I then created a DNS A record for my FOGserver like this:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/60e7aee2-b8c9-4f9a-bf06-aec1a67cf374)
 After that, I downloaded FOG and got into root:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/386d9428-13c3-4acb-a7e8-95e9932f796f)
+Then I ran the following:
+* `tar xvzf fogproject-1.5.10.tar.gz`
+* `cd fogproject-1.5.10/bin`
+* `./installfog.sh`
 
 
