@@ -16,4 +16,6 @@ Now it is possible to create a linked clone of this snapshot (I named my new VM 
 
 ## Configuring FOGserver
 * `hostnamectl set-hostname FOGserver` To set the hostname.
+* `sudo useradd fog` To create the fog user.
+* `sudo usermod -aG wheel fog` To give the fog user sudo privileges.
 
