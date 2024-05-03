@@ -18,4 +18,7 @@ Now it is possible to create a linked clone of this snapshot (I named my new VM 
 * `hostnamectl set-hostname FOGserver` To set the hostname.
 * `sudo useradd fog` To create the fog user.
 * `sudo usermod -aG wheel fog` To give the fog user sudo privileges.
+I then edited the networking via `nmtui` to change the connection to look like this:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/c804cd88-3b7d-4ffb-bbb8-3c41086bed03)
+
 
