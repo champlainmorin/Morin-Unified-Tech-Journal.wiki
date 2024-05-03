@@ -11,6 +11,9 @@ Now it's on to installing Rocky, like above. Make sure to install it onto the 16
 
 Make sure to configure the second drive like so:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/f2774bae-99ba-4157-acf7-53dbf772efb0)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/76e56d88-eeae-4e29-92dc-f5b8a0193284)
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/72e8abb1-1eff-4f5f-af86-9a5bef696fce)
+
 
 Now we can make a snapshot of this sysprepped image like so:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/3c8a8300-2cf2-4d97-836a-9b52a27b411e)
