@@ -15,6 +15,7 @@
 * [Project 3](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-Project-3)
 * [AWS Prepwork](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-AWS-Prep-Assignment)
 * [Wireguard Lab](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-AWS-Wireguard-Lab)
+* [Federated Identity](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/wiki/SEC%E2%80%90440-Federated-Identity-Lab)
 </details>
 
 <details>
