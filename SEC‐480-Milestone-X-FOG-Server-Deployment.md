@@ -9,6 +9,9 @@ Make sure the above hard disk drives are thin-provisioned, so they don't take up
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/9b80d76c-ba2a-434a-817e-b5221e97e8e1)
 Now it's on to installing Rocky, like above. Make sure to install it onto the 16GB drive. I then sysprepped the image with a script that can be found here: https://github.com/champlainmorin/Morin-Unified-Tech-Journal/blob/main/SEC-480/sysprep-scripts/rocky-server.sh 
 
+Make sure to configure the second drive like so:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/f2774bae-99ba-4157-acf7-53dbf772efb0)
+
 Now we can make a snapshot of this sysprepped image like so:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/3c8a8300-2cf2-4d97-836a-9b52a27b411e)
 Now it is possible to create a linked clone of this snapshot (I named my new VM FOGserver), like so:
@@ -25,7 +28,8 @@ I then created a DNS A record for my FOGserver like this:
 After that, I downloaded FOG and got into root:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/386d9428-13c3-4acb-a7e8-95e9932f796f)
 Then I ran the following:
-* `tar xvzf fogproject-1.5.10.tar.gz`
+* `yum install tar`
+* `tar xvzf 1.5.10.tar.gz`
 * `cd fogproject-1.5.10/bin`
 * `./installfog.sh`
 
