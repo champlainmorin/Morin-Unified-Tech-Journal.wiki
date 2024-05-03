@@ -11,5 +11,6 @@ Now it's on to installing Rocky, like above. Make sure to install it onto the 16
 
 Now we can make a snapshot of this sysprepped image like so:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/3c8a8300-2cf2-4d97-836a-9b52a27b411e)
+Now it is possible to create a linked clone of this snapshot, like so:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/21b26710-7bdb-43d2-b3e5-2452dbcde9d0)
 
