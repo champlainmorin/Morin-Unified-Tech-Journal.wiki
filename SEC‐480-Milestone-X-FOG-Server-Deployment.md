@@ -46,3 +46,7 @@ Just make sure to set DHCP settings 66 and 67 to the following:
 The fog site can be accessed by going to `fog.morin.local/fog/management/`. Then, with the computer you want to capture, PXE network boot via the boot menu. Then you should be prompted with FOG, and choose the option to register the host. Then after that is done, you should be able to see the new host in the hosts menu of the website:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/5036629b-f830-4a5c-9b70-e4234561ca7e)
 Under the tasks options in the hosts table, you can click the capture icon in order to schedule an image capture of the computer (just make an empty image first in the images section of the website and associate the empty image with the host in the host management interface for the given host), and then the next time that computer network boots the FOG server will begin capturing an image of that computer. The same thing can be done to deploy a previously captured image.
+
+## VCenter Configs
+Make sure that in the VM settings, the firmware is set to EFI and that secure boot is disabled.
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/98a3d34a-ec4d-4f8e-9838-fa45253e7f78)
