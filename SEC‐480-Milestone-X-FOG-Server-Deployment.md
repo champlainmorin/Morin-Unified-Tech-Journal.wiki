@@ -38,3 +38,6 @@ Then I ran the following:
 
 Then just pick the desired options for installation, most are good at their defaults.
 
+## Configuring AD
+Just make sure to set DHCP settings 66 and 67 to the following:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/cf892192-3bd8-4963-82cd-23c556842d8c)
