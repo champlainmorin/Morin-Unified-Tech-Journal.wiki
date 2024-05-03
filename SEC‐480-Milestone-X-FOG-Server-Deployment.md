@@ -20,5 +20,7 @@ Now it is possible to create a linked clone of this snapshot (I named my new VM 
 * `sudo usermod -aG wheel fog` To give the fog user sudo privileges.
 I then edited the networking via `nmtui` to change the connection to look like this:
 ![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/c804cd88-3b7d-4ffb-bbb8-3c41086bed03)
+I then created a DNS A record for my FOGserver like this:
+![image](https://github.com/champlainmorin/Morin-Unified-Tech-Journal/assets/71420491/60e7aee2-b8c9-4f9a-bf06-aec1a67cf374)
 
 
