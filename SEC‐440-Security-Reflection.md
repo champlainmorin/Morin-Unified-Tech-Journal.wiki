@@ -1,1 +1,3 @@
-Test
+# VRRP Priority War
+1. Considering that there is probably a maximum value for VRRP priority, it would make sense to use it. This is because if another computer somehow connected to the network and set up their own VRRP firewall with a higher priority, it would take precedence over my own official ones. This could be a security risk.
+2. A solution would be to do two things, lock down the network such that only my computers could ever be on it, and also set the priority for the master router to be the highest it can possibly be.
